@@ -63,7 +63,7 @@
     "type": "post",
     "shouldShareToFeed": true
    },
-   "status": "pending_approval"
+   "status": "approved"
   },
   {
    "dueAt": "2026-12-15T16:00:00+03:00",
@@ -76,7 +76,7 @@
     "title": "The Ulm School, 1953–1968",
     "thumbnailUrl": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/01.png"
    },
-   "status": "pending_approval"
+   "status": "approved"
   },
   {
    "dueAt": "2026-12-15T19:00:00+03:00",
@@ -90,7 +90,7 @@
     "type": "reel",
     "shouldShareToFeed": true
    },
-   "status": "pending_approval"
+   "status": "approved"
   },
   {
    "dueAt": "2026-12-15T22:00:00+03:00",
@@ -100,7 +100,7 @@
    "text": "Some of my favourite details have no separate moving parts at all.\n\nA living hinge is a thin, flexible web that joins two rigid parts, moulded in one shot. No pin, no assembly. Polypropylene and polyethylene are the usual choices because their high melt flow fills both the thick and the thin sections.\n\nProtolabs gives a starting point of about 0.3 mm (0.012 in) thickness, with a radius on the stretched side. Get it wrong and it fails: too thin tears, too thick fractures. Done right, it can bend from 1 to 180 degrees.\n\nWhere have you used a living hinge in your own work? I post short design notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Protolabs, “Living hinge basics for injection molding”.\n\n#productdesign #injectionmolding #dfm",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_014-living-hinge/reel.mp4",
    "title": "Living hinge: one part, no pin",
-   "status": "pending_approval"
+   "status": "approved"
   },
   {
    "dueAt": "2026-12-17T09:00:00+03:00",
@@ -142,7 +142,7 @@
     "type": "post",
     "shouldShareToFeed": true
    },
-   "status": "pending_approval"
+   "status": "approved"
   },
   {
    "dueAt": "2026-12-17T17:00:00+03:00",
@@ -155,7 +155,7 @@
     "title": "Thonet No. 14: six parts, ten screws, two nuts",
     "thumbnailUrl": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/01.png"
    },
-   "status": "pending_approval"
+   "status": "approved"
   },
   {
    "dueAt": "2026-12-17T19:00:00+03:00",
@@ -169,7 +169,7 @@
     "type": "reel",
     "shouldShareToFeed": true
    },
-   "status": "pending_approval"
+   "status": "approved"
   },
   {
    "dueAt": "2026-12-17T21:00:00+03:00",
@@ -179,7 +179,7 @@
    "text": "When a render looks like cheap plastic, I check the roughness before I touch the colour.\n\nIn Blender's Principled BSDF, roughness sets the microfacet roughness of the surface. Tiny facets scatter the light: low values give small, sharp highlights, high values spread them out into a soft sheen. Same base colour, same light, and the object reads as a completely different material.\n\nMetallic is the other big switch. At 0 you get a diffuse base with a specular layer on top; at 1 the surface is fully specular and tinted by its base colour.\n\nWhat roughness value do you start with for product renders? More short render notes on Form Layers, @formlayers on Instagram.\n\nSource: Blender Manual, “Principled BSDF”.\n\n#productdesign #3drendering #industrialdesign",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_016-roughness/reel.mp4",
    "title": "Matte or gloss? Roughness in rendering",
-   "status": "pending_approval"
+   "status": "approved"
   },
   {
    "dueAt": "2026-12-19T18:00:00+03:00",
@@ -189,7 +189,7 @@
    "text": "A render can look “off” even when the model is perfect. Often the culprit is the camera.\n\nI made a short dolly zoom to show it. The camera pulls back while the lens zooms from 24 mm to 85 mm, so the object stays the same size in frame. Its shape does not: perspective comes from the distance between camera and object, not from the focal length itself.\n\nClose up, the nearest parts look bigger. For product shots, Rhino’s documentation suggests 50 mm as a starting point and notes that shorter focal lengths give a more aggressive perspective.\n\nWhich focal length do you use for product renders, and why? More short design and render notes on Form Layers, @formlayers on Instagram.\n\nSources: PetaPixel, “Lenses don’t cause perspective distortion”; McNeel, “Framing a rendering”; Adobe, “Dolly zoom shot”.\n\n#productdesign #3drendering #industrialdesign",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_017-focal-length/reel.mp4",
    "title": "24 mm or 85 mm? Dolly zoom",
-   "status": "pending_approval"
+   "status": "approved"
   },
   {
    "dueAt": "2026-12-19T21:00:00+03:00",
@@ -203,7 +203,7 @@
     "type": "reel",
     "shouldShareToFeed": true
    },
-   "status": "pending_approval"
+   "status": "approved"
   },
   {
    "dueAt": "2026-12-20T21:00:00+03:00",
@@ -245,7 +245,7 @@
     "type": "post",
     "shouldShareToFeed": true
    },
-   "status": "pending_approval"
+   "status": "approved"
   },
   {
    "dueAt": "2026-12-20T22:00:00+03:00",
@@ -258,7 +258,8 @@
     "title": "Fillet or chamfer?",
     "thumbnailUrl": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/01.png"
    },
-   "status": "pending_approval"
+   "status": "approved"
   }
- ]
+ ],
+ "approved": "2026-12-13 by Oğuz (project thread)"
 }
