@@ -163,8 +163,8 @@
    "channelId": "6b1161ea8541f09ecb2f1d8a",
    "kind": "reel",
    "text": "Matte or gloss? Start with one slider.\n\nIn Blender's Principled BSDF, roughness sets the microfacet roughness of a surface. Low values give small, sharp highlights; high values spread them out and soften them. Metallic changes the rest: at 1 the surface is fully specular and tinted by its base colour.\n\nWhat roughness do you start with?\n\nSource: Blender Manual, “Principled BSDF”.\n\n#productrendering #blender3d #3drendering #materials #industrialdesign",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_016-roughness/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_016-roughness/cover.png",
+   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_020-roughness-v2/reel.mp4",
+   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_020-roughness-v2/cover.png",
    "instagram": {
     "type": "reel",
     "shouldShareToFeed": true
@@ -177,7 +177,7 @@
    "channelId": "6b15593f5ead0a865d3194ea",
    "kind": "reel",
    "text": "When a render looks like cheap plastic, I check the roughness before I touch the colour.\n\nIn Blender's Principled BSDF, roughness sets the microfacet roughness of the surface. Tiny facets scatter the light: low values give small, sharp highlights, high values spread them out into a soft sheen. Same base colour, same light, and the object reads as a completely different material.\n\nMetallic is the other big switch. At 0 you get a diffuse base with a specular layer on top; at 1 the surface is fully specular and tinted by its base colour.\n\nWhat roughness value do you start with for product renders? More short render notes on Form Layers, @formlayers on Instagram.\n\nSource: Blender Manual, “Principled BSDF”.\n\n#productdesign #3drendering #industrialdesign",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_016-roughness/reel.mp4",
+   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_020-roughness-v2/reel.mp4",
    "title": "Matte or gloss? Roughness in rendering",
    "status": "approved"
   },
@@ -187,7 +187,7 @@
    "channelId": "6b15593f5ead0a865d3194ea",
    "kind": "reel",
    "text": "A render can look “off” even when the model is perfect. Often the culprit is the camera.\n\nI made a short dolly zoom to show it. The camera pulls back while the lens zooms from 24 mm to 85 mm, so the object stays the same size in frame. Its shape does not: perspective comes from the distance between camera and object, not from the focal length itself.\n\nClose up, the nearest parts look bigger. For product shots, Rhino’s documentation suggests 50 mm as a starting point and notes that shorter focal lengths give a more aggressive perspective.\n\nWhich focal length do you use for product renders, and why? More short design and render notes on Form Layers, @formlayers on Instagram.\n\nSources: PetaPixel, “Lenses don’t cause perspective distortion”; McNeel, “Framing a rendering”; Adobe, “Dolly zoom shot”.\n\n#productdesign #3drendering #industrialdesign",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_017-focal-length/reel.mp4",
+   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_021-focal-length-v2/reel.mp4",
    "title": "24 mm or 85 mm? Dolly zoom",
    "status": "approved"
   },
@@ -197,8 +197,8 @@
    "channelId": "6b1161ea8541f09ecb2f1d8a",
    "kind": "reel",
    "text": "Same object, same size, different shape.\n\nIn a dolly zoom the camera moves back while the lens zooms in, here from 24 mm to 85 mm, so the object stays the same size. What changes is perspective: it comes from camera distance, not focal length. Up close, near parts look bigger. Rhino’s docs suggest 50 mm as a starting point for product shots.\n\nWhich focal length do you render with?\n\nSources: PetaPixel, “Lenses don’t cause perspective distortion”; McNeel, “Framing a rendering”; Adobe, “Dolly zoom shot”.\n\n#productrendering #3drendering #keyshot #blender #industrialdesign",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_017-focal-length/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_017-focal-length/cover.png",
+   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_021-focal-length-v2/reel.mp4",
+   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_021-focal-length-v2/cover.png",
    "instagram": {
     "type": "reel",
     "shouldShareToFeed": true
