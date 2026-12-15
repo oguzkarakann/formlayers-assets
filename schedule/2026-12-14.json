@@ -1,533 +1,537 @@
 {
- "week": "2026-12-14",
- "organizationId": "6b11572397ea59d3666e583a",
- "note": "Buffer queue for this week. Collages (Mon/Wed/Fri) are already scheduled in Buffer. Only entries with status \"approved\" may be scheduled; Oğuz approves on Sunday. Schedule with schedulingType automatic, mode customScheduled. Images as {image:{url, metadata:{altText}}}; LinkedIn carousels as a document asset; reels as a video asset. Max 10 scheduled posts in Buffer at once: fill free slots in dueAt order, then set status to \"scheduled\" with the Buffer post id. | 2026-12-15: new format from Dec 16: 2 Reels + 1 post per day; 9 new items (022-030) added, approved. Files are rendered by the daily production task (day before) and only scheduled once the URLs return 200.",
- "already_scheduled": [
-  {
-   "day": "Mon 14",
-   "what": "Collage · Red Dot",
-   "instagram": "19:00",
-   "linkedin": "17:00"
-  },
-  {
-   "day": "Wed 16",
-   "what": "Collage · Pritzker",
-   "instagram": "12:00",
-   "linkedin": "16:00"
-  },
-  {
-   "day": "Fri 18",
-   "what": "Collage · Design Turkey",
-   "instagram": "21:00",
-   "linkedin": "15:00"
-  }
- ],
- "posts": [
-  {
-   "dueAt": "2026-12-15T15:00:00+03:00",
-   "channel": "instagram",
-   "channelId": "6b1161ea8541f09ecb2f1d8a",
-   "kind": "carousel",
-   "text": "After the Bauhaus came Ulm.\n\nThe Hochschule für Gestaltung Ulm was founded in 1953 by Inge Scholl, Otl Aicher and Max Bill. Bill designed its building and was its first rector. In the mid-1950s, Ulm lecturer Hans Gugelot designed phono devices for Braun. In November 1968 the state parliament withdrew all funding; only 637 students had studied there.\n\nWhich design school shaped how you think?\n\nSources: HfG-Archiv Ulm / Museum Ulm, “History”; City of Ulm, “HfG College for Design”.\n\n#hfgulm #designhistory #industrialdesign #bauhaus #braun",
-   "images": [
+  "week": "2026-12-14",
+  "organizationId": "6b11572397ea59d3666e583a",
+  "note": "Buffer queue for this week. Collages (Mon/Wed/Fri) are already scheduled in Buffer. Only entries with status \"approved\" may be scheduled; Oğuz approves on Sunday. Schedule with schedulingType automatic, mode customScheduled. Images as {image:{url, metadata:{altText}}}; LinkedIn carousels as a document asset; reels as a video asset. Max 10 scheduled posts in Buffer at once: fill free slots in dueAt order, then set status to \"scheduled\" with the Buffer post id. | 2026-12-15: new format from Dec 16: 2 Reels + 1 post per day; 9 new items (022-030) added, approved. Files are rendered by the daily production task (day before) and only scheduled once the URLs return 200.",
+  "already_scheduled": [
     {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/01.png",
-     "altText": "Cover: geometric construction drawing of squares and circles; headline 'The Ulm School', 1953–68."
+      "day": "Mon 14",
+      "what": "Collage · Red Dot",
+      "instagram": "19:00",
+      "linkedin": "17:00"
     },
     {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/02.png",
-     "altText": "1953: Inge Scholl, Otl Aicher and Max Bill found the school; first classes at the vh Ulm."
+      "day": "Wed 16",
+      "what": "Collage · Pritzker",
+      "instagram": "12:00",
+      "linkedin": "16:00"
     },
     {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/03.png",
-     "altText": "Timeline 1953–1968; 1955: Max Bill's building on the Oberer Kuhberg opens, Bill is first rector; he leaves in 1957."
-    },
-    {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/04.png",
-     "altText": "Five departments: Industrial Design, Visual Communication, Building, Information (closed 1964), Film (independent 1961)."
-    },
-    {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/05.png",
-     "altText": "Teaching meets industry: Hans Gugelot designed phono devices for Braun; the 1956 SK 4 is credited to Gugelot and Dieter Rams."
-    },
-    {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/06.png",
-     "altText": "1968: the state parliament withdrew funding and the school closed; 15 years, 637 students."
-    },
-    {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/07.png",
-     "altText": "Question: Which school shaped how you design? Sources: HfG-Archiv Ulm / Museum Ulm, City of Ulm."
+      "day": "Fri 18",
+      "what": "Collage · Design Turkey",
+      "instagram": "21:00",
+      "linkedin": "15:00"
     }
-   ],
-   "instagram": {
-    "type": "post",
-    "shouldShareToFeed": true
-   },
-   "status": "approved"
-  },
-  {
-   "dueAt": "2026-12-15T16:00:00+03:00",
-   "channel": "linkedin",
-   "channelId": "6b15593f5ead0a865d3194ea",
-   "kind": "carousel",
-   "text": "When people talk about design schools, the Bauhaus usually takes the spotlight. I keep coming back to the school that came after it: the Hochschule für Gestaltung Ulm.\n\nIt was founded in 1953 by Inge Scholl, Otl Aicher and Max Bill. Bill designed the building on the Oberer Kuhberg and served as its first rector. The school taught industrial design, visual communication, building, information and film, and in the mid-1950s lecturer Hans Gugelot was already designing phono devices for Braun.\n\nThen it ended. In November 1968 the state parliament withdrew all funding. Only 637 students studied there in 15 years, yet I still see its systematic way of thinking in how many of us approach products today.\n\nWhich school or teacher shaped the way you design? I break down topics like this every week on Form Layers, @formlayers on Instagram.\n\nSources: HfG-Archiv Ulm / Museum Ulm, “History”; City of Ulm, “HfG College for Design”.\n\n#industrialdesign #designhistory #productdesign",
-   "document": {
-    "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/ulm-school.pdf",
-    "title": "The Ulm School, 1953–1968",
-    "thumbnailUrl": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/01.png"
-   },
-   "status": "approved"
-  },
-  {
-   "dueAt": "2026-12-15T19:00:00+03:00",
-   "channel": "instagram",
-   "channelId": "6b1161ea8541f09ecb2f1d8a",
-   "kind": "reel",
-   "text": "One part. No pin.\n\nA living hinge is a thin, flexible web that joins two rigid parts in a single moulding. Polypropylene and polyethylene suit it best: their high melt flow fills thick and thin sections. Protolabs gives about 0.3 mm (0.012 in) thickness as a starting point. Too thin and it tears; too thick and it fractures.\n\nWhere have you seen a living hinge today?\n\nSource: Protolabs, “Living hinge basics for injection molding”.\n\n#livinghinge #injectionmolding #productdesign #dfm #industrialdesign",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_014-living-hinge/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_014-living-hinge/cover.png",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   },
-   "status": "approved"
-  },
-  {
-   "dueAt": "2026-12-15T22:00:00+03:00",
-   "channel": "linkedin",
-   "channelId": "6b15593f5ead0a865d3194ea",
-   "kind": "reel",
-   "text": "Some of my favourite details have no separate moving parts at all.\n\nA living hinge is a thin, flexible web that joins two rigid parts, moulded in one shot. No pin, no assembly. Polypropylene and polyethylene are the usual choices because their high melt flow fills both the thick and the thin sections.\n\nProtolabs gives a starting point of about 0.3 mm (0.012 in) thickness, with a radius on the stretched side. Get it wrong and it fails: too thin tears, too thick fractures. Done right, it can bend from 1 to 180 degrees.\n\nWhere have you used a living hinge in your own work? I post short design notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Protolabs, “Living hinge basics for injection molding”.\n\n#productdesign #injectionmolding #dfm",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_014-living-hinge/reel.mp4",
-   "title": "Living hinge: one part, no pin",
-   "status": "approved"
-  },
-  {
-   "dueAt": "2026-12-17T09:00:00+03:00",
-   "channel": "instagram",
-   "channelId": "6b1161ea8541f09ecb2f1d8a",
-   "kind": "carousel",
-   "text": "Six parts, ten screws, two nuts.\n\nThonet launched chair No. 14 in 1859. Its wood is steamed for hours until it is soft enough to bend into curves. Shipped apart, 36 chairs fit in a one-cubic-metre box, and over 50 million had been produced by 1930. Thonet still makes it today as the 214.\n\nWhat would you design with only six parts?\n\nSources: Design Museum, “Thonet Chair No. 14”; Thonet, “The Thonet principle”.\n\n#thonet #bentwood #furnituredesign #industrialdesign #designhistory",
-   "images": [
+  ],
+  "posts": [
     {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/01.png",
-     "altText": "Cover: line drawing of a bentwood side chair; headline 'Six parts, ten screws, two nuts.' Thonet chair No. 14, 1859."
+      "dueAt": "2026-12-15T15:00:00+03:00",
+      "channel": "instagram",
+      "channelId": "6b1161ea8541f09ecb2f1d8a",
+      "kind": "carousel",
+      "text": "After the Bauhaus came Ulm.\n\nThe Hochschule für Gestaltung Ulm was founded in 1953 by Inge Scholl, Otl Aicher and Max Bill. Bill designed its building and was its first rector. In the mid-1950s, Ulm lecturer Hans Gugelot designed phono devices for Braun. In November 1968 the state parliament withdrew all funding; only 637 students had studied there.\n\nWhich design school shaped how you think?\n\nSources: HfG-Archiv Ulm / Museum Ulm, “History”; City of Ulm, “HfG College for Design”.\n\n#hfgulm #designhistory #industrialdesign #bauhaus #braun",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/01.png",
+          "altText": "Cover: geometric construction drawing of squares and circles; headline 'The Ulm School', 1953–68."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/02.png",
+          "altText": "1953: Inge Scholl, Otl Aicher and Max Bill found the school; first classes at the vh Ulm."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/03.png",
+          "altText": "Timeline 1953–1968; 1955: Max Bill's building on the Oberer Kuhberg opens, Bill is first rector; he leaves in 1957."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/04.png",
+          "altText": "Five departments: Industrial Design, Visual Communication, Building, Information (closed 1964), Film (independent 1961)."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/05.png",
+          "altText": "Teaching meets industry: Hans Gugelot designed phono devices for Braun; the 1956 SK 4 is credited to Gugelot and Dieter Rams."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/06.png",
+          "altText": "1968: the state parliament withdrew funding and the school closed; 15 years, 637 students."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/07.png",
+          "altText": "Question: Which school shaped how you design? Sources: HfG-Archiv Ulm / Museum Ulm, City of Ulm."
+        }
+      ],
+      "instagram": {
+        "type": "post",
+        "shouldShareToFeed": true
+      },
+      "status": "approved"
     },
     {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/02.png",
-     "altText": "1859: Thonet launches chair No. 14; Michael Thonet perfected bending solid wood in the 1850s."
+      "dueAt": "2026-12-15T16:00:00+03:00",
+      "channel": "linkedin",
+      "channelId": "6b15593f5ead0a865d3194ea",
+      "kind": "carousel",
+      "text": "When people talk about design schools, the Bauhaus usually takes the spotlight. I keep coming back to the school that came after it: the Hochschule für Gestaltung Ulm.\n\nIt was founded in 1953 by Inge Scholl, Otl Aicher and Max Bill. Bill designed the building on the Oberer Kuhberg and served as its first rector. The school taught industrial design, visual communication, building, information and film, and in the mid-1950s lecturer Hans Gugelot was already designing phono devices for Braun.\n\nThen it ended. In November 1968 the state parliament withdrew all funding. Only 637 students studied there in 15 years, yet I still see its systematic way of thinking in how many of us approach products today.\n\nWhich school or teacher shaped the way you design? I break down topics like this every week on Form Layers, @formlayers on Instagram.\n\nSources: HfG-Archiv Ulm / Museum Ulm, “History”; City of Ulm, “HfG College for Design”.\n\n#industrialdesign #designhistory #productdesign",
+      "document": {
+        "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/ulm-school.pdf",
+        "title": "The Ulm School, 1953–1968",
+        "thumbnailUrl": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_013-ulm-school/01.png"
+      },
+      "status": "approved"
     },
     {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/03.png",
-     "altText": "Diagram: a straight piece of wood with steam becomes a bent curve. Steam, then bend."
+      "dueAt": "2026-12-15T19:00:00+03:00",
+      "channel": "instagram",
+      "channelId": "6b1161ea8541f09ecb2f1d8a",
+      "kind": "reel",
+      "text": "One part. No pin.\n\nA living hinge is a thin, flexible web that joins two rigid parts in a single moulding. Polypropylene and polyethylene suit it best: their high melt flow fills thick and thin sections. Protolabs gives about 0.3 mm (0.012 in) thickness as a starting point. Too thin and it tears; too thick and it fractures.\n\nWhere have you seen a living hinge today?\n\nSource: Protolabs, “Living hinge basics for injection molding”.\n\n#livinghinge #injectionmolding #productdesign #dfm #industrialdesign",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_014-living-hinge/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_014-living-hinge/cover.png",
+      "instagram": {
+        "type": "reel",
+        "shouldShareToFeed": true
+      },
+      "status": "approved"
     },
     {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/04.png",
-     "altText": "Bill of materials: six bent-wood parts (back, loop, seat, two legs, ring), 10 screws, 2 nuts."
+      "dueAt": "2026-12-15T22:00:00+03:00",
+      "channel": "linkedin",
+      "channelId": "6b15593f5ead0a865d3194ea",
+      "kind": "reel",
+      "text": "Some of my favourite details have no separate moving parts at all.\n\nA living hinge is a thin, flexible web that joins two rigid parts, moulded in one shot. No pin, no assembly. Polypropylene and polyethylene are the usual choices because their high melt flow fills both the thick and the thin sections.\n\nProtolabs gives a starting point of about 0.3 mm (0.012 in) thickness, with a radius on the stretched side. Get it wrong and it fails: too thin tears, too thick fractures. Done right, it can bend from 1 to 180 degrees.\n\nWhere have you used a living hinge in your own work? I post short design notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Protolabs, “Living hinge basics for injection molding”.\n\n#productdesign #injectionmolding #dfm",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-15_014-living-hinge/reel.mp4",
+      "title": "Living hinge: one part, no pin",
+      "status": "approved"
     },
     {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/05.png",
-     "altText": "Isometric one-cubic-metre box marked x36: 36 chairs shipped apart fit in one box."
+      "dueAt": "2026-12-17T09:00:00+03:00",
+      "channel": "instagram",
+      "channelId": "6b1161ea8541f09ecb2f1d8a",
+      "kind": "carousel",
+      "text": "Six parts, ten screws, two nuts.\n\nThonet launched chair No. 14 in 1859. Its wood is steamed for hours until it is soft enough to bend into curves. Shipped apart, 36 chairs fit in a one-cubic-metre box, and over 50 million had been produced by 1930. Thonet still makes it today as the 214.\n\nWhat would you design with only six parts?\n\nSources: Design Museum, “Thonet Chair No. 14”; Thonet, “The Thonet principle”.\n\n#thonet #bentwood #furnituredesign #industrialdesign #designhistory",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/01.png",
+          "altText": "Cover: line drawing of a bentwood side chair; headline 'Six parts, ten screws, two nuts.' Thonet chair No. 14, 1859."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/02.png",
+          "altText": "1859: Thonet launches chair No. 14; Michael Thonet perfected bending solid wood in the 1850s."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/03.png",
+          "altText": "Diagram: a straight piece of wood with steam becomes a bent curve. Steam, then bend."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/04.png",
+          "altText": "Bill of materials: six bent-wood parts (back, loop, seat, two legs, ring), 10 screws, 2 nuts."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/05.png",
+          "altText": "Isometric one-cubic-metre box marked x36: 36 chairs shipped apart fit in one box."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/06.png",
+          "altText": "50M: over 50 million produced by 1930; Thonet still makes it as the 214."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/07.png",
+          "altText": "Question: What would you design with only six parts? Sources: Design Museum, Thonet."
+        }
+      ],
+      "instagram": {
+        "type": "post",
+        "shouldShareToFeed": true
+      },
+      "status": "approved"
     },
     {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/06.png",
-     "altText": "50M: over 50 million produced by 1930; Thonet still makes it as the 214."
+      "dueAt": "2026-12-17T17:00:00+03:00",
+      "channel": "linkedin",
+      "channelId": "6b15593f5ead0a865d3194ea",
+      "kind": "carousel",
+      "text": "Some of the best design lessons are more than 160 years old.\n\nThonet launched chair No. 14 in 1859: six pieces of bent wood, ten screws and two nuts. Michael Thonet had perfected the bending of solid wood in the 1850s. Steam it for hours and it becomes soft enough to bend into curves.\n\nWhat I admire most is the logistics. Shipped apart, 36 chairs and their screws fit in a box of one cubic metre. By 1930 over 50 million had been produced, and Thonet still makes the chair today as the 214.\n\nWhat would you design if you were limited to six parts? I share stories like this a few times a week on Form Layers, @formlayers on Instagram.\n\nSources: Design Museum, “Thonet Chair No. 14”; Thonet, “The Thonet principle”.\n\n#furnituredesign #industrialdesign #designhistory",
+      "document": {
+        "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/thonet-no-14.pdf",
+        "title": "Thonet No. 14: six parts, ten screws, two nuts",
+        "thumbnailUrl": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/01.png"
+      },
+      "status": "approved"
     },
     {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/07.png",
-     "altText": "Question: What would you design with only six parts? Sources: Design Museum, Thonet."
+      "dueAt": "2026-12-17T19:00:00+03:00",
+      "channel": "instagram",
+      "channelId": "6b1161ea8541f09ecb2f1d8a",
+      "kind": "reel",
+      "text": "Matte or gloss? Start with one slider.\n\nIn Blender's Principled BSDF, roughness sets the microfacet roughness of a surface. Low values give small, sharp highlights; high values spread them out and soften them. Metallic changes the rest: at 1 the surface is fully specular and tinted by its base colour.\n\nWhat roughness do you start with?\n\nSource: Blender Manual, “Principled BSDF”.\n\n#productrendering #blender3d #3drendering #materials #industrialdesign",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_020-roughness-v2/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_020-roughness-v2/cover.png",
+      "instagram": {
+        "type": "reel",
+        "shouldShareToFeed": true
+      },
+      "status": "approved"
+    },
+    {
+      "dueAt": "2026-12-17T21:00:00+03:00",
+      "channel": "linkedin",
+      "channelId": "6b15593f5ead0a865d3194ea",
+      "kind": "reel",
+      "text": "When a render looks like cheap plastic, I check the roughness before I touch the colour.\n\nIn Blender's Principled BSDF, roughness sets the microfacet roughness of the surface. Tiny facets scatter the light: low values give small, sharp highlights, high values spread them out into a soft sheen. Same base colour, same light, and the object reads as a completely different material.\n\nMetallic is the other big switch. At 0 you get a diffuse base with a specular layer on top; at 1 the surface is fully specular and tinted by its base colour.\n\nWhat roughness value do you start with for product renders? More short render notes on Form Layers, @formlayers on Instagram.\n\nSource: Blender Manual, “Principled BSDF”.\n\n#productdesign #3drendering #industrialdesign",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_020-roughness-v2/reel.mp4",
+      "title": "Matte or gloss? Roughness in rendering",
+      "status": "approved"
+    },
+    {
+      "dueAt": "2026-12-19T18:00:00+03:00",
+      "channel": "linkedin",
+      "channelId": "6b15593f5ead0a865d3194ea",
+      "kind": "reel",
+      "text": "A render can look “off” even when the model is perfect. Often the culprit is the camera.\n\nI made a short dolly zoom to show it. The camera pulls back while the lens zooms from 24 mm to 85 mm, so the object stays the same size in frame. Its shape does not: perspective comes from the distance between camera and object, not from the focal length itself.\n\nClose up, the nearest parts look bigger. For product shots, Rhino’s documentation suggests 50 mm as a starting point and notes that shorter focal lengths give a more aggressive perspective.\n\nWhich focal length do you use for product renders, and why? More short design and render notes on Form Layers, @formlayers on Instagram.\n\nSources: PetaPixel, “Lenses don’t cause perspective distortion”; McNeel, “Framing a rendering”; Adobe, “Dolly zoom shot”.\n\n#productdesign #3drendering #industrialdesign",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_021-focal-length-v2/reel.mp4",
+      "title": "24 mm or 85 mm? Dolly zoom",
+      "status": "approved"
+    },
+    {
+      "dueAt": "2026-12-19T21:00:00+03:00",
+      "channel": "instagram",
+      "channelId": "6b1161ea8541f09ecb2f1d8a",
+      "kind": "reel",
+      "text": "Same object, same size, different shape.\n\nIn a dolly zoom the camera moves back while the lens zooms in, here from 24 mm to 85 mm, so the object stays the same size. What changes is perspective: it comes from camera distance, not focal length. Up close, near parts look bigger. Rhino’s docs suggest 50 mm as a starting point for product shots.\n\nWhich focal length do you render with?\n\nSources: PetaPixel, “Lenses don’t cause perspective distortion”; McNeel, “Framing a rendering”; Adobe, “Dolly zoom shot”.\n\n#productrendering #3drendering #keyshot #blender #industrialdesign",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_021-focal-length-v2/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_021-focal-length-v2/cover.png",
+      "instagram": {
+        "type": "reel",
+        "shouldShareToFeed": true
+      },
+      "status": "approved"
+    },
+    {
+      "dueAt": "2026-12-20T21:00:00+03:00",
+      "channel": "instagram",
+      "channelId": "6b1161ea8541f09ecb2f1d8a",
+      "kind": "carousel",
+      "text": "Fillet or chamfer?\n\nA fillet is a rounded edge; a chamfer is a flat, sloped one, also called a bevel. Fillets help spread stress, and for moulded parts Protolabs suggests an inside radius of at least half the wall thickness. A 60° chamfer on a hole works as a lead-in for the screw. Filleting every edge, though, drives up cost.\n\nWhich one do you reach for first?\n\nSources: Protolabs, “Fillets and chamfers” and “Cutting corners on injection-molded parts”; Xometry, chamfers and fillets.\n\n#productdesign #cad #dfm #injectionmolding #industrialdesign",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/01.png",
+          "altText": "Cover: section drawings of a filleted (rounded) corner and a chamfered (sloped) corner; headline 'Fillet or chamfer?'"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/02.png",
+          "altText": "Definitions: a fillet is a rounded edge or corner; a chamfer is a flat, sloped edge, also called a bevel."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/03.png",
+          "altText": "Sharp vs filleted L-shaped corner with stress lines: fillets spread stress and help molten plastic flow."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/04.png",
+          "altText": "Moulding rule diagram: inside radius at least half the wall thickness; outside radius equals inside radius plus wall."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/05.png",
+          "altText": "A screw above a hole with a 60-degree chamfer acting as a lead-in; chamfers ease assembly."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/06.png",
+          "altText": "Comparison table: fillet spreads stress, helps flow, easier to handle; chamfer is a lead-in, eases assembly, simpler tooling. Filleting every edge drives up cost."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/07.png",
+          "altText": "Question: Which do you reach for first? Sources: Protolabs, Xometry."
+        }
+      ],
+      "instagram": {
+        "type": "post",
+        "shouldShareToFeed": true
+      },
+      "status": "approved"
+    },
+    {
+      "dueAt": "2026-12-20T22:00:00+03:00",
+      "channel": "linkedin",
+      "channelId": "6b15593f5ead0a865d3194ea",
+      "kind": "carousel",
+      "text": "Every sharp edge on a part is a small decision: fillet or chamfer?\n\nA fillet rounds the edge; a chamfer cuts it at a flat slope, also called a bevel. Fillets help reduce stress and spread it over a larger surface, and in injection moulding rounded corners help molten plastic flow. Protolabs recommends an inside radius of at least half the wall thickness, with the outside radius equal to the inside radius plus the wall.\n\nChamfers earn their place at assembly. A 60° chamfer on a screw hole acts as a lead-in, and chamfers make mating parts easier to fit. Neither is free: filleting every edge drives up the cost of a part.\n\nWhich do you reach for first in CAD, and what makes you switch? I post short notes like this on Form Layers, @formlayers on Instagram.\n\nSources: Protolabs, “Fillets and chamfers” and “Cutting corners on injection-molded parts”; Xometry, “Machining costs of chamfers and fillets”.\n\n#productdesign #mechanicaldesign #dfm",
+      "document": {
+        "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/fillet-or-chamfer.pdf",
+        "title": "Fillet or chamfer?",
+        "thumbnailUrl": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/01.png"
+      },
+      "status": "approved"
+    },
+    {
+      "dueAt": "2026-12-16T18:00:00+03:00",
+      "channel": "instagram",
+      "channelId": "6b1161ea8541f09ecb2f1d8a",
+      "kind": "reel",
+      "text": "A screw boss should be strong, not thick.\n\nA boss is the post a screw bites into. Protolabs suggests its wall be 40 to 60 percent of the wall it rises from. Go thicker and you invite sink on the other side. Gussets add strength without adding thickness, and a rib can tie a boss to a nearby wall. Draft on the boss: half a degree to 3 degrees, depending on height.\n\nHow many bosses are hiding in the device in your hand?\n\nSource: Protolabs, “Plastic Boss Design on Molded Parts”.\n\n#injectionmolding #productdesign #dfm #industrialdesign",
+      "shotlist": "Original enclosure half-shell in latte ABS (floor, back wall, side wall) with a cylindrical screw boss + triangular gussets; copper metal pan-head screw. Shots: hero 3/4; stop-motion gussets 0>2>3>4 from above; stop-motion screw driving down; macro boss wall. Labels: WALL 40-60% OF NOMINAL, DRAFT 0.5-3°. End: Strong, / not thick.",
+      "status": "scheduled",
+      "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-16_022-boss-design/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-16_022-boss-design/cover.png",
+      "instagram": {
+        "type": "reel",
+        "shouldShareToFeed": true
+      },
+      "bufferPostId": "6b2191e1775bf43bef05abeb"
+    },
+    {
+      "dueAt": "2026-12-16T15:00:00+03:00",
+      "channel": "linkedin",
+      "channelId": "6b15593f5ead0a865d3194ea",
+      "kind": "reel",
+      "text": "Every screw in a plastic housing needs somewhere to bite. That somewhere is a boss.\n\nThe instinct is to make it chunky. Protolabs suggests the opposite: a boss wall of 40 to 60 percent of the wall it rises from, because thicker sections cool unevenly and leave sink marks on the visible side.\n\nStrength comes from gussets instead, thin triangular ribs around the boss, and from ribs that tie it to a nearby wall. Draft of half a degree to 3 degrees helps it release from the mould.\n\nWhat's your rule of thumb for bosses? I share short notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Protolabs, “Plastic Boss Design on Molded Parts”.\n\n#productdesign #injectionmolding #dfm",
+      "shotlist": "Original enclosure half-shell in latte ABS (floor, back wall, side wall) with a cylindrical screw boss + triangular gussets; copper metal pan-head screw. Shots: hero 3/4; stop-motion gussets 0>2>3>4 from above; stop-motion screw driving down; macro boss wall. Labels: WALL 40-60% OF NOMINAL, DRAFT 0.5-3°. End: Strong, / not thick.",
+      "status": "scheduled",
+      "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-16_022-boss-design/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-16_022-boss-design/cover.png",
+      "title": "Screw bosses: strong, not thick",
+      "bufferPostId": "6b2191da775bf43bef05a7ab"
+    },
+    {
+      "dueAt": "2026-12-16T20:00:00+03:00",
+      "channel": "instagram",
+      "channelId": "6b1161ea8541f09ecb2f1d8a",
+      "kind": "reel",
+      "text": "No screws. One click.\n\nA snap-fit is a flexible, hook-like piece that catches in a pocket or slot in the mating part. Protolabs moulds it best with a sliding shutoff, which needs the hook aligned with the mould's opening direction and a small relief hole beneath it. A flexible polymer like ABS makes a better clip than acrylic or PEEK.\n\nWhat's the last thing you opened with a snap?\n\nSource: Protolabs, “5 Ways to Master Complex Features in Injection-Molded Parts”.\n\n#snapfit #injectionmolding #productdesign #dfm",
+      "shotlist": "Original two-part box: dark Kahve base with a recess on one side, copper ABS lid with a cantilever hook and barb. Shots: hero 3/4 closed; stop-motion side view of lid coming down, hook deflecting over the edge and snapping into the recess; held side macro. Labels: CANTILEVER HOOK, BARB, POCKET. End: No screws. / One click.",
+      "status": "scheduled",
+      "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-16_023-snap-fit/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-16_023-snap-fit/cover.png",
+      "instagram": {
+        "type": "reel",
+        "shouldShareToFeed": true
+      },
+      "bufferPostId": "6b2191ec775bf43bef05ad88"
+    },
+    {
+      "dueAt": "2026-12-16T17:00:00+03:00",
+      "channel": "linkedin",
+      "channelId": "6b15593f5ead0a865d3194ea",
+      "kind": "reel",
+      "text": "Some of the cleverest joints in product design have no fasteners at all.\n\nA snap-fit is a flexible hook that catches in a pocket or slot on the mating part. It bends on the way in and springs back to lock.\n\nProtolabs notes that it moulds best with a sliding shutoff, which means aligning the hook with the mould's opening direction and allowing a small relief hole under it. Material matters too: a flexible polymer like ABS makes a better clip than acrylic or PEEK.\n\nWhere do you prefer a snap over a screw? I post design notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Protolabs, “5 Ways to Master Complex Features in Injection-Molded Parts”.\n\n#productdesign #injectionmolding #dfm",
+      "shotlist": "Original two-part box: dark Kahve base with a recess on one side, copper ABS lid with a cantilever hook and barb. Shots: hero 3/4 closed; stop-motion side view of lid coming down, hook deflecting over the edge and snapping into the recess; held side macro. Labels: CANTILEVER HOOK, BARB, POCKET. End: No screws. / One click.",
+      "status": "scheduled",
+      "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-16_023-snap-fit/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-16_023-snap-fit/cover.png",
+      "title": "Snap-fits: no screws, one click",
+      "bufferPostId": "6b2191ec53996d8aa2f7fb22"
+    },
+    {
+      "dueAt": "2026-12-17T21:00:00+03:00",
+      "channel": "instagram",
+      "channelId": "6b1161ea8541f09ecb2f1d8a",
+      "kind": "reel",
+      "text": "Stiffness without thickness.\n\nWhen a wall needs to be stronger, the instinct is to make it thicker. Moulders add ribs instead. Protolabs recommends ribs and gussets no more than 60 percent of the nominal wall thickness, so the part stays stiff without thick sections that cause sink and warp.\n\nWhere would you add the first rib?\n\nSource: Protolabs, “Design Stronger Molded Parts with Ribs, Gussets, and Durable Materials”.\n\n#injectionmolding #productdesign #dfm #industrialdesign",
+      "shotlist": "Original moulded panel/tray in Kum ABS seen from below with a rib grid; copper accent on one rib. Shots: hero underside 3/4; stop-motion ribs appearing 0>2>4>grid; macro rib vs wall thickness with bracket. Labels: RIB ≤ 60% OF WALL, NO THICK WALLS. End: Stiff, / not heavy.",
+      "status": "approved",
+      "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_024-ribs/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_024-ribs/cover.png",
+      "instagram": {
+        "type": "reel",
+        "shouldShareToFeed": true
+      }
+    },
+    {
+      "dueAt": "2026-12-17T19:00:00+03:00",
+      "channel": "linkedin",
+      "channelId": "6b15593f5ead0a865d3194ea",
+      "kind": "reel",
+      "text": "A thicker wall is rarely the right answer in a moulded part.\n\nThick sections cool slowly and unevenly, which leads to sink and warp. Ribs give you stiffness instead, and they cost far less material.\n\nProtolabs' guideline is simple: ribs and gussets no more than 60 percent of the nominal wall thickness. Gussets reinforce walls or bosses to the floor without thickening anything.\n\nHow do you decide where ribs go? I share notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Protolabs, “Design Stronger Molded Parts with Ribs, Gussets, and Durable Materials”.\n\n#productdesign #injectionmolding #dfm",
+      "shotlist": "Original moulded panel/tray in Kum ABS seen from below with a rib grid; copper accent on one rib. Shots: hero underside 3/4; stop-motion ribs appearing 0>2>4>grid; macro rib vs wall thickness with bracket. Labels: RIB ≤ 60% OF WALL, NO THICK WALLS. End: Stiff, / not heavy.",
+      "status": "approved",
+      "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_024-ribs/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_024-ribs/cover.png",
+      "title": "Ribs: thin walls, strong parts"
+    },
+    {
+      "dueAt": "2026-12-18T18:00:00+03:00",
+      "channel": "instagram",
+      "channelId": "6b1161ea8541f09ecb2f1d8a",
+      "kind": "reel",
+      "text": "Blur is a choice.\n\nIn Blender's camera, depth of field comes from two settings: focus distance, the point that stays sharp, and F-Stop, which sets how much the rest blurs. Lower F-Stop values give a stronger depth of field effect. Same scene, same light, a different mood.\n\nWhich F-Stop do you start with?\n\nSource: Blender Manual, “Cameras”.\n\n#productrendering #blender3d #3drendering #industrialdesign",
+      "shotlist": "Row of 3-4 identical original objects (e.g. copper-accented knobs) receding diagonally on Krem stone. Stop-motion F-stop sequence f/1.4 > 2.8 > 5.6 > 11 > 22 with focus on the middle object; held shots at f/1.4 and f/16. Labels: F/1.4 STRONG BLUR, F/16 MORE IN FOCUS, FOCUS DISTANCE. End: Blur / is a choice.",
+      "status": "approved",
+      "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-18_025-depth-of-field/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-18_025-depth-of-field/cover.png",
+      "instagram": {
+        "type": "reel",
+        "shouldShareToFeed": true
+      }
+    },
+    {
+      "dueAt": "2026-12-18T16:00:00+03:00",
+      "channel": "linkedin",
+      "channelId": "6b15593f5ead0a865d3194ea",
+      "kind": "reel",
+      "text": "One slider changes the mood of a product render more than almost anything else: F-Stop.\n\nIn Blender, depth of field is set by a focus distance, the point that stays sharp, and an F-Stop ratio that defines the amount of blur. Lower values give a stronger effect.\n\nWide open, the eye goes straight to one detail. Stopped down, the whole object reads as a whole. Neither is right; it depends on the story.\n\nHow shallow do you go? I post render notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Blender Manual, “Cameras”.\n\n#productrendering #blender3d #industrialdesign",
+      "shotlist": "Row of 3-4 identical original objects (e.g. copper-accented knobs) receding diagonally on Krem stone. Stop-motion F-stop sequence f/1.4 > 2.8 > 5.6 > 11 > 22 with focus on the middle object; held shots at f/1.4 and f/16. Labels: F/1.4 STRONG BLUR, F/16 MORE IN FOCUS, FOCUS DISTANCE. End: Blur / is a choice.",
+      "status": "approved",
+      "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-18_025-depth-of-field/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-18_025-depth-of-field/cover.png",
+      "title": "Depth of field: one number, a different mood"
+    },
+    {
+      "dueAt": "2026-12-18T22:00:00+03:00",
+      "channel": "instagram",
+      "channelId": "6b1161ea8541f09ecb2f1d8a",
+      "kind": "reel",
+      "text": "Thick sections leave a mark.\n\nWhen a wall is much thicker than its neighbours, it cools slowly and the surface can pull in: a sink mark. Protolabs links non-uniform walls to sink, warp and internal stress. The fix is to keep walls uniform and core out thick sections, which also saves material.\n\nHave you spotted a sink mark on a product today?\n\nSource: Protolabs, “Injection Molding Wall Thickness Guidelines”.\n\n#injectionmolding #productdesign #dfm #industrialdesign",
+      "shotlist": "Original moulded part section in latte ABS: a thick solid section beside a cored-out version. Shots: hero; macro of a subtle sink dimple on the visible face opposite a thick section (raking light); stop-motion coring out the thick section; held cored version. Labels: THICK = SINK, CORE IT OUT, KEEP WALLS UNIFORM. End: Uniform / walls.",
+      "status": "approved",
+      "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-18_026-sink-marks/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-18_026-sink-marks/cover.png",
+      "instagram": {
+        "type": "reel",
+        "shouldShareToFeed": true
+      }
+    },
+    {
+      "dueAt": "2026-12-18T17:00:00+03:00",
+      "channel": "linkedin",
+      "channelId": "6b15593f5ead0a865d3194ea",
+      "kind": "reel",
+      "text": "Look at the back of a cheap plastic part in raking light and you will often see small dips. Those are sink marks.\n\nThey appear where a section is much thicker than the walls around it. Protolabs ties non-uniform walls to sink, warp, internal stress and dimensional inaccuracy, and suggests walls no less than 40 to 60 percent of adjacent walls.\n\nThe classic fix is coring out: removing material from thick sections while leaving a strong core. Lighter, cheaper, and often just as strong.\n\nWhere do you most often fight sink? I share notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Protolabs, “Injection Molding Wall Thickness Guidelines”.\n\n#productdesign #injectionmolding #dfm",
+      "shotlist": "Original moulded part section in latte ABS: a thick solid section beside a cored-out version. Shots: hero; macro of a subtle sink dimple on the visible face opposite a thick section (raking light); stop-motion coring out the thick section; held cored version. Labels: THICK = SINK, CORE IT OUT, KEEP WALLS UNIFORM. End: Uniform / walls.",
+      "status": "approved",
+      "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-18_026-sink-marks/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-18_026-sink-marks/cover.png",
+      "title": "Sink marks: where thick walls show"
+    },
+    {
+      "dueAt": "2026-12-19T20:00:00+03:00",
+      "channel": "instagram",
+      "channelId": "6b1161ea8541f09ecb2f1d8a",
+      "kind": "post",
+      "text": "Sharp edges look fake.\n\nReal objects almost never have perfectly sharp edges, and in a render that is what gives a model away. In Blender, the Bevel modifier rounds edges non-destructively: Width sets the size, Segments sets how many loops make the curve. A small bevel catches a thin line of light.\n\nHow wide is your default bevel?\n\nSource: Blender Manual, “Bevel Modifier”.\n\n#productrendering #blender3d #3dmodeling #industrialdesign",
+      "shotlist": "Single 1080x1350 render (or 3-slide render carousel): the same original copper-accented block twice, left with perfectly sharp edges, right with small bevels catching a thin line of light. Macro crop of the bevel highlight. Minimal mono labels allowed only on carousel slides 2-3 (NO BEVEL / BEVEL 2 SEGMENTS).",
+      "status": "approved",
+      "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_027-bevel/01.png",
+          "altText": "Render: the same original block with sharp edges and with small bevels catching a thin line of light."
+        }
+      ],
+      "instagram": {
+        "type": "post",
+        "shouldShareToFeed": true
+      }
+    },
+    {
+      "dueAt": "2026-12-19T09:00:00+03:00",
+      "channel": "linkedin",
+      "channelId": "6b15593f5ead0a865d3194ea",
+      "kind": "post",
+      "text": "The fastest way to make a product render look more real costs almost nothing: bevel the edges.\n\nPerfectly sharp edges barely exist in manufactured objects, and in a render they show up as flat, lifeless silhouettes. A small bevel gives each edge a thin highlight.\n\nIn Blender, the Bevel modifier does this non-destructively. Width sets the size of the bevel, Segments the number of loops that form the curve.\n\nDo you bevel in the model or in the shader? I post render notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Blender Manual, “Bevel Modifier”.\n\n#productrendering #blender3d #3dmodeling",
+      "shotlist": "Single 1080x1350 render (or 3-slide render carousel): the same original copper-accented block twice, left with perfectly sharp edges, right with small bevels catching a thin line of light. Macro crop of the bevel highlight. Minimal mono labels allowed only on carousel slides 2-3 (NO BEVEL / BEVEL 2 SEGMENTS).",
+      "status": "approved",
+      "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_027-bevel/01.png",
+          "altText": "Render: the same original block with sharp edges and with small bevels catching a thin line of light."
+        }
+      ]
+    },
+    {
+      "dueAt": "2026-12-19T22:00:00+03:00",
+      "channel": "instagram",
+      "channelId": "6b1161ea8541f09ecb2f1d8a",
+      "kind": "reel",
+      "text": "Look at the edges.\n\nThe Fresnel effect: the amount of light a surface reflects depends on the viewing angle. At grazing angles more light is reflected than when you look straight at it, so the rim of a glossy object glows. In Blender, higher IOR values give stronger reflection at the edges.\n\nCan you see it on your coffee cup right now?\n\nSource: Blender Manual, “Fresnel Node”.\n\n#productrendering #blender3d #3drendering #materials",
+      "shotlist": "Original glossy dark ceramic-like sphere/cylinder object on Krem stone; camera orbit as stop-motion from head-on to grazing; held macro of bright rim reflection at the silhouette. Labels: HEAD-ON: LESS REFLECTION, GRAZING: MORE, IOR. End: Edges / reflect more.",
+      "status": "approved",
+      "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_028-fresnel/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_028-fresnel/cover.png",
+      "instagram": {
+        "type": "reel",
+        "shouldShareToFeed": true
+      }
+    },
+    {
+      "dueAt": "2026-12-19T22:00:00+03:00",
+      "channel": "linkedin",
+      "channelId": "6b15593f5ead0a865d3194ea",
+      "kind": "reel",
+      "text": "One small physics effect does a lot of work in realistic product renders: Fresnel.\n\nA surface reflects more light at grazing angles than when viewed head-on. That is why the edge of a glossy object brightens while its centre shows more of its own colour.\n\nBlender's Fresnel node computes this from the index of refraction. Higher IOR values give stronger reflection at the edges.\n\nDo you tweak IOR or leave it at default? I share render notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Blender Manual, “Fresnel Node”.\n\n#productrendering #blender3d #materials",
+      "shotlist": "Original glossy dark ceramic-like sphere/cylinder object on Krem stone; camera orbit as stop-motion from head-on to grazing; held macro of bright rim reflection at the silhouette. Labels: HEAD-ON: LESS REFLECTION, GRAZING: MORE, IOR. End: Edges / reflect more.",
+      "status": "approved",
+      "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_028-fresnel/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_028-fresnel/cover.png",
+      "title": "Fresnel: why edges reflect more"
+    },
+    {
+      "dueAt": "2026-12-20T20:00:00+03:00",
+      "channel": "instagram",
+      "channelId": "6b1161ea8541f09ecb2f1d8a",
+      "kind": "reel",
+      "text": "Some features won't let the part out.\n\nAn undercut is any feature that prevents a moulded part from being ejected: a side hole, a hook, a recess not aligned with the mould's opening. Protolabs lists ways around it: move the parting line, add a side-action, use bumpoffs for flexible materials, hand-loaded inserts, sliding shutoffs, or simply redesign.\n\nWhich would you try first?\n\nSource: Protolabs, “6 Ways to Achieve Undercut Success in Molded Parts”.\n\n#injectionmolding #productdesign #dfm #industrialdesign",
+      "shotlist": "Original simple two-half mould (Kahve) opening around a copper part with a side hole; stop-motion mould halves pulling apart and getting stuck on the undercut; then a side-action slide moving out perpendicular before the mould opens. Labels: UNDERCUT, PARTING LINE, SIDE-ACTION. End: Design / for the pull.",
+      "status": "approved",
+      "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_029-undercuts/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_029-undercuts/cover.png",
+      "instagram": {
+        "type": "reel",
+        "shouldShareToFeed": true
+      }
+    },
+    {
+      "dueAt": "2026-12-20T21:00:00+03:00",
+      "channel": "linkedin",
+      "channelId": "6b15593f5ead0a865d3194ea",
+      "kind": "reel",
+      "text": "A mould opens in one direction. Anything on the part that blocks that pull is an undercut.\n\nSide holes, hooks and recesses are common culprits. Protolabs lists six ways to handle them: move the parting line, add a side-action, let flexible materials bump off, use hand-loaded inserts, use sliding shutoffs, or redesign the part or add a secondary operation.\n\nThe cheapest fix is usually the redesign, made early.\n\nWhat's your go-to undercut workaround? I post design notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Protolabs, “6 Ways to Achieve Undercut Success in Molded Parts”.\n\n#productdesign #injectionmolding #dfm",
+      "shotlist": "Original simple two-half mould (Kahve) opening around a copper part with a side hole; stop-motion mould halves pulling apart and getting stuck on the undercut; then a side-action slide moving out perpendicular before the mould opens. Labels: UNDERCUT, PARTING LINE, SIDE-ACTION. End: Design / for the pull.",
+      "status": "approved",
+      "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_029-undercuts/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_029-undercuts/cover.png",
+      "title": "Undercuts: features that fight the mould"
+    },
+    {
+      "dueAt": "2026-12-20T22:00:00+03:00",
+      "channel": "instagram",
+      "channelId": "6b1161ea8541f09ecb2f1d8a",
+      "kind": "reel",
+      "text": "Change the world, change the product.\n\nIn Blender, the World sets the background and environment lighting: a fixed colour, a sky model or an HDRI. For image based lighting, the manual recommends the Environment Texture node, which maps an equirectangular image around the scene. Every reflection on a glossy product comes from it.\n\nStudio HDRI or sunset?\n\nSource: Blender Manual, “World Environment”.\n\n#productrendering #blender3d #3drendering #hdri",
+      "shotlist": "Original glossy copper-and-aluminium object; same object lit by plain gray world > studio-like gradient world > warm sunset-like gradient world (procedural sky/gradient textures, no downloaded HDRIs needed); stop-motion world rotation showing reflections moving; held macro of reflection. Labels: WORLD = LIGHT, REFLECTIONS COME FROM IT, ENVIRONMENT TEXTURE. End: The world / is the light.",
+      "status": "approved",
+      "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_030-hdri-lighting/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_030-hdri-lighting/cover.png",
+      "instagram": {
+        "type": "reel",
+        "shouldShareToFeed": true
+      }
+    },
+    {
+      "dueAt": "2026-12-20T06:00:00+03:00",
+      "channel": "linkedin",
+      "channelId": "6b15593f5ead0a865d3194ea",
+      "kind": "reel",
+      "text": "On glossy products, most of what you see is a reflection of the world around them.\n\nIn Blender, the World defines that environment. Its surface shader sets the background and the environment lighting, as a fixed colour, a sky model or an HDRI. For image based lighting, the manual recommends the Environment Texture node for correct equirectangular mapping.\n\nRotate the HDRI and the highlights travel across the surface. It's one of the quickest ways to find a product's best angle.\n\nWhat's your favourite lighting setup? I post render notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Blender Manual, “World Environment”.\n\n#productrendering #blender3d #hdri",
+      "shotlist": "Original glossy copper-and-aluminium object; same object lit by plain gray world > studio-like gradient world > warm sunset-like gradient world (procedural sky/gradient textures, no downloaded HDRIs needed); stop-motion world rotation showing reflections moving; held macro of reflection. Labels: WORLD = LIGHT, REFLECTIONS COME FROM IT, ENVIRONMENT TEXTURE. End: The world / is the light.",
+      "status": "approved",
+      "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
+      "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_030-hdri-lighting/reel.mp4",
+      "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_030-hdri-lighting/cover.png",
+      "title": "HDRI lighting: the world lights the product"
     }
-   ],
-   "instagram": {
-    "type": "post",
-    "shouldShareToFeed": true
-   },
-   "status": "approved"
-  },
-  {
-   "dueAt": "2026-12-17T17:00:00+03:00",
-   "channel": "linkedin",
-   "channelId": "6b15593f5ead0a865d3194ea",
-   "kind": "carousel",
-   "text": "Some of the best design lessons are more than 160 years old.\n\nThonet launched chair No. 14 in 1859: six pieces of bent wood, ten screws and two nuts. Michael Thonet had perfected the bending of solid wood in the 1850s. Steam it for hours and it becomes soft enough to bend into curves.\n\nWhat I admire most is the logistics. Shipped apart, 36 chairs and their screws fit in a box of one cubic metre. By 1930 over 50 million had been produced, and Thonet still makes the chair today as the 214.\n\nWhat would you design if you were limited to six parts? I share stories like this a few times a week on Form Layers, @formlayers on Instagram.\n\nSources: Design Museum, “Thonet Chair No. 14”; Thonet, “The Thonet principle”.\n\n#furnituredesign #industrialdesign #designhistory",
-   "document": {
-    "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/thonet-no-14.pdf",
-    "title": "Thonet No. 14: six parts, ten screws, two nuts",
-    "thumbnailUrl": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_015-thonet-no-14/01.png"
-   },
-   "status": "approved"
-  },
-  {
-   "dueAt": "2026-12-17T19:00:00+03:00",
-   "channel": "instagram",
-   "channelId": "6b1161ea8541f09ecb2f1d8a",
-   "kind": "reel",
-   "text": "Matte or gloss? Start with one slider.\n\nIn Blender's Principled BSDF, roughness sets the microfacet roughness of a surface. Low values give small, sharp highlights; high values spread them out and soften them. Metallic changes the rest: at 1 the surface is fully specular and tinted by its base colour.\n\nWhat roughness do you start with?\n\nSource: Blender Manual, “Principled BSDF”.\n\n#productrendering #blender3d #3drendering #materials #industrialdesign",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_020-roughness-v2/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_020-roughness-v2/cover.png",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   },
-   "status": "approved"
-  },
-  {
-   "dueAt": "2026-12-17T21:00:00+03:00",
-   "channel": "linkedin",
-   "channelId": "6b15593f5ead0a865d3194ea",
-   "kind": "reel",
-   "text": "When a render looks like cheap plastic, I check the roughness before I touch the colour.\n\nIn Blender's Principled BSDF, roughness sets the microfacet roughness of the surface. Tiny facets scatter the light: low values give small, sharp highlights, high values spread them out into a soft sheen. Same base colour, same light, and the object reads as a completely different material.\n\nMetallic is the other big switch. At 0 you get a diffuse base with a specular layer on top; at 1 the surface is fully specular and tinted by its base colour.\n\nWhat roughness value do you start with for product renders? More short render notes on Form Layers, @formlayers on Instagram.\n\nSource: Blender Manual, “Principled BSDF”.\n\n#productdesign #3drendering #industrialdesign",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_020-roughness-v2/reel.mp4",
-   "title": "Matte or gloss? Roughness in rendering",
-   "status": "approved"
-  },
-  {
-   "dueAt": "2026-12-19T18:00:00+03:00",
-   "channel": "linkedin",
-   "channelId": "6b15593f5ead0a865d3194ea",
-   "kind": "reel",
-   "text": "A render can look “off” even when the model is perfect. Often the culprit is the camera.\n\nI made a short dolly zoom to show it. The camera pulls back while the lens zooms from 24 mm to 85 mm, so the object stays the same size in frame. Its shape does not: perspective comes from the distance between camera and object, not from the focal length itself.\n\nClose up, the nearest parts look bigger. For product shots, Rhino’s documentation suggests 50 mm as a starting point and notes that shorter focal lengths give a more aggressive perspective.\n\nWhich focal length do you use for product renders, and why? More short design and render notes on Form Layers, @formlayers on Instagram.\n\nSources: PetaPixel, “Lenses don’t cause perspective distortion”; McNeel, “Framing a rendering”; Adobe, “Dolly zoom shot”.\n\n#productdesign #3drendering #industrialdesign",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_021-focal-length-v2/reel.mp4",
-   "title": "24 mm or 85 mm? Dolly zoom",
-   "status": "approved"
-  },
-  {
-   "dueAt": "2026-12-19T21:00:00+03:00",
-   "channel": "instagram",
-   "channelId": "6b1161ea8541f09ecb2f1d8a",
-   "kind": "reel",
-   "text": "Same object, same size, different shape.\n\nIn a dolly zoom the camera moves back while the lens zooms in, here from 24 mm to 85 mm, so the object stays the same size. What changes is perspective: it comes from camera distance, not focal length. Up close, near parts look bigger. Rhino’s docs suggest 50 mm as a starting point for product shots.\n\nWhich focal length do you render with?\n\nSources: PetaPixel, “Lenses don’t cause perspective distortion”; McNeel, “Framing a rendering”; Adobe, “Dolly zoom shot”.\n\n#productrendering #3drendering #keyshot #blender #industrialdesign",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_021-focal-length-v2/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_021-focal-length-v2/cover.png",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   },
-   "status": "approved"
-  },
-  {
-   "dueAt": "2026-12-20T21:00:00+03:00",
-   "channel": "instagram",
-   "channelId": "6b1161ea8541f09ecb2f1d8a",
-   "kind": "carousel",
-   "text": "Fillet or chamfer?\n\nA fillet is a rounded edge; a chamfer is a flat, sloped one, also called a bevel. Fillets help spread stress, and for moulded parts Protolabs suggests an inside radius of at least half the wall thickness. A 60° chamfer on a hole works as a lead-in for the screw. Filleting every edge, though, drives up cost.\n\nWhich one do you reach for first?\n\nSources: Protolabs, “Fillets and chamfers” and “Cutting corners on injection-molded parts”; Xometry, chamfers and fillets.\n\n#productdesign #cad #dfm #injectionmolding #industrialdesign",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/01.png",
-     "altText": "Cover: section drawings of a filleted (rounded) corner and a chamfered (sloped) corner; headline 'Fillet or chamfer?'"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/02.png",
-     "altText": "Definitions: a fillet is a rounded edge or corner; a chamfer is a flat, sloped edge, also called a bevel."
-    },
-    {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/03.png",
-     "altText": "Sharp vs filleted L-shaped corner with stress lines: fillets spread stress and help molten plastic flow."
-    },
-    {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/04.png",
-     "altText": "Moulding rule diagram: inside radius at least half the wall thickness; outside radius equals inside radius plus wall."
-    },
-    {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/05.png",
-     "altText": "A screw above a hole with a 60-degree chamfer acting as a lead-in; chamfers ease assembly."
-    },
-    {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/06.png",
-     "altText": "Comparison table: fillet spreads stress, helps flow, easier to handle; chamfer is a lead-in, eases assembly, simpler tooling. Filleting every edge drives up cost."
-    },
-    {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/07.png",
-     "altText": "Question: Which do you reach for first? Sources: Protolabs, Xometry."
-    }
-   ],
-   "instagram": {
-    "type": "post",
-    "shouldShareToFeed": true
-   },
-   "status": "approved"
-  },
-  {
-   "dueAt": "2026-12-20T22:00:00+03:00",
-   "channel": "linkedin",
-   "channelId": "6b15593f5ead0a865d3194ea",
-   "kind": "carousel",
-   "text": "Every sharp edge on a part is a small decision: fillet or chamfer?\n\nA fillet rounds the edge; a chamfer cuts it at a flat slope, also called a bevel. Fillets help reduce stress and spread it over a larger surface, and in injection moulding rounded corners help molten plastic flow. Protolabs recommends an inside radius of at least half the wall thickness, with the outside radius equal to the inside radius plus the wall.\n\nChamfers earn their place at assembly. A 60° chamfer on a screw hole acts as a lead-in, and chamfers make mating parts easier to fit. Neither is free: filleting every edge drives up the cost of a part.\n\nWhich do you reach for first in CAD, and what makes you switch? I post short notes like this on Form Layers, @formlayers on Instagram.\n\nSources: Protolabs, “Fillets and chamfers” and “Cutting corners on injection-molded parts”; Xometry, “Machining costs of chamfers and fillets”.\n\n#productdesign #mechanicaldesign #dfm",
-   "document": {
-    "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/fillet-or-chamfer.pdf",
-    "title": "Fillet or chamfer?",
-    "thumbnailUrl": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_018-fillet-or-chamfer/01.png"
-   },
-   "status": "approved"
-  },
-  {
-   "dueAt": "2026-12-16T18:00:00+03:00",
-   "channel": "instagram",
-   "channelId": "6b1161ea8541f09ecb2f1d8a",
-   "kind": "reel",
-   "text": "A screw boss should be strong, not thick.\n\nA boss is the post a screw bites into. Protolabs suggests its wall be 40 to 60 percent of the wall it rises from. Go thicker and you invite sink on the other side. Gussets add strength without adding thickness, and a rib can tie a boss to a nearby wall. Draft on the boss: half a degree to 3 degrees, depending on height.\n\nHow many bosses are hiding in the device in your hand?\n\nSource: Protolabs, “Plastic Boss Design on Molded Parts”.\n\n#injectionmolding #productdesign #dfm #industrialdesign",
-   "shotlist": "Original enclosure half-shell in latte ABS (floor, back wall, side wall) with a cylindrical screw boss + triangular gussets; copper metal pan-head screw. Shots: hero 3/4; stop-motion gussets 0>2>3>4 from above; stop-motion screw driving down; macro boss wall. Labels: WALL 40-60% OF NOMINAL, DRAFT 0.5-3°. End: Strong, / not thick.",
-   "status": "approved",
-   "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-16_022-boss-design/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-16_022-boss-design/cover.png",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
-   "dueAt": "2026-12-16T15:00:00+03:00",
-   "channel": "linkedin",
-   "channelId": "6b15593f5ead0a865d3194ea",
-   "kind": "reel",
-   "text": "Every screw in a plastic housing needs somewhere to bite. That somewhere is a boss.\n\nThe instinct is to make it chunky. Protolabs suggests the opposite: a boss wall of 40 to 60 percent of the wall it rises from, because thicker sections cool unevenly and leave sink marks on the visible side.\n\nStrength comes from gussets instead, thin triangular ribs around the boss, and from ribs that tie it to a nearby wall. Draft of half a degree to 3 degrees helps it release from the mould.\n\nWhat's your rule of thumb for bosses? I share short notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Protolabs, “Plastic Boss Design on Molded Parts”.\n\n#productdesign #injectionmolding #dfm",
-   "shotlist": "Original enclosure half-shell in latte ABS (floor, back wall, side wall) with a cylindrical screw boss + triangular gussets; copper metal pan-head screw. Shots: hero 3/4; stop-motion gussets 0>2>3>4 from above; stop-motion screw driving down; macro boss wall. Labels: WALL 40-60% OF NOMINAL, DRAFT 0.5-3°. End: Strong, / not thick.",
-   "status": "approved",
-   "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-16_022-boss-design/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-16_022-boss-design/cover.png",
-   "title": "Screw bosses: strong, not thick"
-  },
-  {
-   "dueAt": "2026-12-16T20:00:00+03:00",
-   "channel": "instagram",
-   "channelId": "6b1161ea8541f09ecb2f1d8a",
-   "kind": "reel",
-   "text": "No screws. One click.\n\nA snap-fit is a flexible, hook-like piece that catches in a pocket or slot in the mating part. Protolabs moulds it best with a sliding shutoff, which needs the hook aligned with the mould's opening direction and a small relief hole beneath it. A flexible polymer like ABS makes a better clip than acrylic or PEEK.\n\nWhat's the last thing you opened with a snap?\n\nSource: Protolabs, “5 Ways to Master Complex Features in Injection-Molded Parts”.\n\n#snapfit #injectionmolding #productdesign #dfm",
-   "shotlist": "Original two-part box: dark Kahve base with a recess on one side, copper ABS lid with a cantilever hook and barb. Shots: hero 3/4 closed; stop-motion side view of lid coming down, hook deflecting over the edge and snapping into the recess; held side macro. Labels: CANTILEVER HOOK, BARB, POCKET. End: No screws. / One click.",
-   "status": "approved",
-   "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-16_023-snap-fit/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-16_023-snap-fit/cover.png",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
-   "dueAt": "2026-12-16T17:00:00+03:00",
-   "channel": "linkedin",
-   "channelId": "6b15593f5ead0a865d3194ea",
-   "kind": "reel",
-   "text": "Some of the cleverest joints in product design have no fasteners at all.\n\nA snap-fit is a flexible hook that catches in a pocket or slot on the mating part. It bends on the way in and springs back to lock.\n\nProtolabs notes that it moulds best with a sliding shutoff, which means aligning the hook with the mould's opening direction and allowing a small relief hole under it. Material matters too: a flexible polymer like ABS makes a better clip than acrylic or PEEK.\n\nWhere do you prefer a snap over a screw? I post design notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Protolabs, “5 Ways to Master Complex Features in Injection-Molded Parts”.\n\n#productdesign #injectionmolding #dfm",
-   "shotlist": "Original two-part box: dark Kahve base with a recess on one side, copper ABS lid with a cantilever hook and barb. Shots: hero 3/4 closed; stop-motion side view of lid coming down, hook deflecting over the edge and snapping into the recess; held side macro. Labels: CANTILEVER HOOK, BARB, POCKET. End: No screws. / One click.",
-   "status": "approved",
-   "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-16_023-snap-fit/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-16_023-snap-fit/cover.png",
-   "title": "Snap-fits: no screws, one click"
-  },
-  {
-   "dueAt": "2026-12-17T21:00:00+03:00",
-   "channel": "instagram",
-   "channelId": "6b1161ea8541f09ecb2f1d8a",
-   "kind": "reel",
-   "text": "Stiffness without thickness.\n\nWhen a wall needs to be stronger, the instinct is to make it thicker. Moulders add ribs instead. Protolabs recommends ribs and gussets no more than 60 percent of the nominal wall thickness, so the part stays stiff without thick sections that cause sink and warp.\n\nWhere would you add the first rib?\n\nSource: Protolabs, “Design Stronger Molded Parts with Ribs, Gussets, and Durable Materials”.\n\n#injectionmolding #productdesign #dfm #industrialdesign",
-   "shotlist": "Original moulded panel/tray in Kum ABS seen from below with a rib grid; copper accent on one rib. Shots: hero underside 3/4; stop-motion ribs appearing 0>2>4>grid; macro rib vs wall thickness with bracket. Labels: RIB ≤ 60% OF WALL, NO THICK WALLS. End: Stiff, / not heavy.",
-   "status": "approved",
-   "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_024-ribs/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_024-ribs/cover.png",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
-   "dueAt": "2026-12-17T19:00:00+03:00",
-   "channel": "linkedin",
-   "channelId": "6b15593f5ead0a865d3194ea",
-   "kind": "reel",
-   "text": "A thicker wall is rarely the right answer in a moulded part.\n\nThick sections cool slowly and unevenly, which leads to sink and warp. Ribs give you stiffness instead, and they cost far less material.\n\nProtolabs' guideline is simple: ribs and gussets no more than 60 percent of the nominal wall thickness. Gussets reinforce walls or bosses to the floor without thickening anything.\n\nHow do you decide where ribs go? I share notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Protolabs, “Design Stronger Molded Parts with Ribs, Gussets, and Durable Materials”.\n\n#productdesign #injectionmolding #dfm",
-   "shotlist": "Original moulded panel/tray in Kum ABS seen from below with a rib grid; copper accent on one rib. Shots: hero underside 3/4; stop-motion ribs appearing 0>2>4>grid; macro rib vs wall thickness with bracket. Labels: RIB ≤ 60% OF WALL, NO THICK WALLS. End: Stiff, / not heavy.",
-   "status": "approved",
-   "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_024-ribs/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-17_024-ribs/cover.png",
-   "title": "Ribs: thin walls, strong parts"
-  },
-  {
-   "dueAt": "2026-12-18T18:00:00+03:00",
-   "channel": "instagram",
-   "channelId": "6b1161ea8541f09ecb2f1d8a",
-   "kind": "reel",
-   "text": "Blur is a choice.\n\nIn Blender's camera, depth of field comes from two settings: focus distance, the point that stays sharp, and F-Stop, which sets how much the rest blurs. Lower F-Stop values give a stronger depth of field effect. Same scene, same light, a different mood.\n\nWhich F-Stop do you start with?\n\nSource: Blender Manual, “Cameras”.\n\n#productrendering #blender3d #3drendering #industrialdesign",
-   "shotlist": "Row of 3-4 identical original objects (e.g. copper-accented knobs) receding diagonally on Krem stone. Stop-motion F-stop sequence f/1.4 > 2.8 > 5.6 > 11 > 22 with focus on the middle object; held shots at f/1.4 and f/16. Labels: F/1.4 STRONG BLUR, F/16 MORE IN FOCUS, FOCUS DISTANCE. End: Blur / is a choice.",
-   "status": "approved",
-   "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-18_025-depth-of-field/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-18_025-depth-of-field/cover.png",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
-   "dueAt": "2026-12-18T16:00:00+03:00",
-   "channel": "linkedin",
-   "channelId": "6b15593f5ead0a865d3194ea",
-   "kind": "reel",
-   "text": "One slider changes the mood of a product render more than almost anything else: F-Stop.\n\nIn Blender, depth of field is set by a focus distance, the point that stays sharp, and an F-Stop ratio that defines the amount of blur. Lower values give a stronger effect.\n\nWide open, the eye goes straight to one detail. Stopped down, the whole object reads as a whole. Neither is right; it depends on the story.\n\nHow shallow do you go? I post render notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Blender Manual, “Cameras”.\n\n#productrendering #blender3d #industrialdesign",
-   "shotlist": "Row of 3-4 identical original objects (e.g. copper-accented knobs) receding diagonally on Krem stone. Stop-motion F-stop sequence f/1.4 > 2.8 > 5.6 > 11 > 22 with focus on the middle object; held shots at f/1.4 and f/16. Labels: F/1.4 STRONG BLUR, F/16 MORE IN FOCUS, FOCUS DISTANCE. End: Blur / is a choice.",
-   "status": "approved",
-   "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-18_025-depth-of-field/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-18_025-depth-of-field/cover.png",
-   "title": "Depth of field: one number, a different mood"
-  },
-  {
-   "dueAt": "2026-12-18T22:00:00+03:00",
-   "channel": "instagram",
-   "channelId": "6b1161ea8541f09ecb2f1d8a",
-   "kind": "reel",
-   "text": "Thick sections leave a mark.\n\nWhen a wall is much thicker than its neighbours, it cools slowly and the surface can pull in: a sink mark. Protolabs links non-uniform walls to sink, warp and internal stress. The fix is to keep walls uniform and core out thick sections, which also saves material.\n\nHave you spotted a sink mark on a product today?\n\nSource: Protolabs, “Injection Molding Wall Thickness Guidelines”.\n\n#injectionmolding #productdesign #dfm #industrialdesign",
-   "shotlist": "Original moulded part section in latte ABS: a thick solid section beside a cored-out version. Shots: hero; macro of a subtle sink dimple on the visible face opposite a thick section (raking light); stop-motion coring out the thick section; held cored version. Labels: THICK = SINK, CORE IT OUT, KEEP WALLS UNIFORM. End: Uniform / walls.",
-   "status": "approved",
-   "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-18_026-sink-marks/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-18_026-sink-marks/cover.png",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
-   "dueAt": "2026-12-18T17:00:00+03:00",
-   "channel": "linkedin",
-   "channelId": "6b15593f5ead0a865d3194ea",
-   "kind": "reel",
-   "text": "Look at the back of a cheap plastic part in raking light and you will often see small dips. Those are sink marks.\n\nThey appear where a section is much thicker than the walls around it. Protolabs ties non-uniform walls to sink, warp, internal stress and dimensional inaccuracy, and suggests walls no less than 40 to 60 percent of adjacent walls.\n\nThe classic fix is coring out: removing material from thick sections while leaving a strong core. Lighter, cheaper, and often just as strong.\n\nWhere do you most often fight sink? I share notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Protolabs, “Injection Molding Wall Thickness Guidelines”.\n\n#productdesign #injectionmolding #dfm",
-   "shotlist": "Original moulded part section in latte ABS: a thick solid section beside a cored-out version. Shots: hero; macro of a subtle sink dimple on the visible face opposite a thick section (raking light); stop-motion coring out the thick section; held cored version. Labels: THICK = SINK, CORE IT OUT, KEEP WALLS UNIFORM. End: Uniform / walls.",
-   "status": "approved",
-   "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-18_026-sink-marks/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-18_026-sink-marks/cover.png",
-   "title": "Sink marks: where thick walls show"
-  },
-  {
-   "dueAt": "2026-12-19T20:00:00+03:00",
-   "channel": "instagram",
-   "channelId": "6b1161ea8541f09ecb2f1d8a",
-   "kind": "post",
-   "text": "Sharp edges look fake.\n\nReal objects almost never have perfectly sharp edges, and in a render that is what gives a model away. In Blender, the Bevel modifier rounds edges non-destructively: Width sets the size, Segments sets how many loops make the curve. A small bevel catches a thin line of light.\n\nHow wide is your default bevel?\n\nSource: Blender Manual, “Bevel Modifier”.\n\n#productrendering #blender3d #3dmodeling #industrialdesign",
-   "shotlist": "Single 1080x1350 render (or 3-slide render carousel): the same original copper-accented block twice, left with perfectly sharp edges, right with small bevels catching a thin line of light. Macro crop of the bevel highlight. Minimal mono labels allowed only on carousel slides 2-3 (NO BEVEL / BEVEL 2 SEGMENTS).",
-   "status": "approved",
-   "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_027-bevel/01.png",
-     "altText": "Render: the same original block with sharp edges and with small bevels catching a thin line of light."
-    }
-   ],
-   "instagram": {
-    "type": "post",
-    "shouldShareToFeed": true
-   }
-  },
-  {
-   "dueAt": "2026-12-19T09:00:00+03:00",
-   "channel": "linkedin",
-   "channelId": "6b15593f5ead0a865d3194ea",
-   "kind": "post",
-   "text": "The fastest way to make a product render look more real costs almost nothing: bevel the edges.\n\nPerfectly sharp edges barely exist in manufactured objects, and in a render they show up as flat, lifeless silhouettes. A small bevel gives each edge a thin highlight.\n\nIn Blender, the Bevel modifier does this non-destructively. Width sets the size of the bevel, Segments the number of loops that form the curve.\n\nDo you bevel in the model or in the shader? I post render notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Blender Manual, “Bevel Modifier”.\n\n#productrendering #blender3d #3dmodeling",
-   "shotlist": "Single 1080x1350 render (or 3-slide render carousel): the same original copper-accented block twice, left with perfectly sharp edges, right with small bevels catching a thin line of light. Macro crop of the bevel highlight. Minimal mono labels allowed only on carousel slides 2-3 (NO BEVEL / BEVEL 2 SEGMENTS).",
-   "status": "approved",
-   "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_027-bevel/01.png",
-     "altText": "Render: the same original block with sharp edges and with small bevels catching a thin line of light."
-    }
-   ]
-  },
-  {
-   "dueAt": "2026-12-19T22:00:00+03:00",
-   "channel": "instagram",
-   "channelId": "6b1161ea8541f09ecb2f1d8a",
-   "kind": "reel",
-   "text": "Look at the edges.\n\nThe Fresnel effect: the amount of light a surface reflects depends on the viewing angle. At grazing angles more light is reflected than when you look straight at it, so the rim of a glossy object glows. In Blender, higher IOR values give stronger reflection at the edges.\n\nCan you see it on your coffee cup right now?\n\nSource: Blender Manual, “Fresnel Node”.\n\n#productrendering #blender3d #3drendering #materials",
-   "shotlist": "Original glossy dark ceramic-like sphere/cylinder object on Krem stone; camera orbit as stop-motion from head-on to grazing; held macro of bright rim reflection at the silhouette. Labels: HEAD-ON: LESS REFLECTION, GRAZING: MORE, IOR. End: Edges / reflect more.",
-   "status": "approved",
-   "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_028-fresnel/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_028-fresnel/cover.png",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
-   "dueAt": "2026-12-19T22:00:00+03:00",
-   "channel": "linkedin",
-   "channelId": "6b15593f5ead0a865d3194ea",
-   "kind": "reel",
-   "text": "One small physics effect does a lot of work in realistic product renders: Fresnel.\n\nA surface reflects more light at grazing angles than when viewed head-on. That is why the edge of a glossy object brightens while its centre shows more of its own colour.\n\nBlender's Fresnel node computes this from the index of refraction. Higher IOR values give stronger reflection at the edges.\n\nDo you tweak IOR or leave it at default? I share render notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Blender Manual, “Fresnel Node”.\n\n#productrendering #blender3d #materials",
-   "shotlist": "Original glossy dark ceramic-like sphere/cylinder object on Krem stone; camera orbit as stop-motion from head-on to grazing; held macro of bright rim reflection at the silhouette. Labels: HEAD-ON: LESS REFLECTION, GRAZING: MORE, IOR. End: Edges / reflect more.",
-   "status": "approved",
-   "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_028-fresnel/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-19_028-fresnel/cover.png",
-   "title": "Fresnel: why edges reflect more"
-  },
-  {
-   "dueAt": "2026-12-20T20:00:00+03:00",
-   "channel": "instagram",
-   "channelId": "6b1161ea8541f09ecb2f1d8a",
-   "kind": "reel",
-   "text": "Some features won't let the part out.\n\nAn undercut is any feature that prevents a moulded part from being ejected: a side hole, a hook, a recess not aligned with the mould's opening. Protolabs lists ways around it: move the parting line, add a side-action, use bumpoffs for flexible materials, hand-loaded inserts, sliding shutoffs, or simply redesign.\n\nWhich would you try first?\n\nSource: Protolabs, “6 Ways to Achieve Undercut Success in Molded Parts”.\n\n#injectionmolding #productdesign #dfm #industrialdesign",
-   "shotlist": "Original simple two-half mould (Kahve) opening around a copper part with a side hole; stop-motion mould halves pulling apart and getting stuck on the undercut; then a side-action slide moving out perpendicular before the mould opens. Labels: UNDERCUT, PARTING LINE, SIDE-ACTION. End: Design / for the pull.",
-   "status": "approved",
-   "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_029-undercuts/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_029-undercuts/cover.png",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
-   "dueAt": "2026-12-20T21:00:00+03:00",
-   "channel": "linkedin",
-   "channelId": "6b15593f5ead0a865d3194ea",
-   "kind": "reel",
-   "text": "A mould opens in one direction. Anything on the part that blocks that pull is an undercut.\n\nSide holes, hooks and recesses are common culprits. Protolabs lists six ways to handle them: move the parting line, add a side-action, let flexible materials bump off, use hand-loaded inserts, use sliding shutoffs, or redesign the part or add a secondary operation.\n\nThe cheapest fix is usually the redesign, made early.\n\nWhat's your go-to undercut workaround? I post design notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Protolabs, “6 Ways to Achieve Undercut Success in Molded Parts”.\n\n#productdesign #injectionmolding #dfm",
-   "shotlist": "Original simple two-half mould (Kahve) opening around a copper part with a side hole; stop-motion mould halves pulling apart and getting stuck on the undercut; then a side-action slide moving out perpendicular before the mould opens. Labels: UNDERCUT, PARTING LINE, SIDE-ACTION. End: Design / for the pull.",
-   "status": "approved",
-   "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_029-undercuts/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_029-undercuts/cover.png",
-   "title": "Undercuts: features that fight the mould"
-  },
-  {
-   "dueAt": "2026-12-20T22:00:00+03:00",
-   "channel": "instagram",
-   "channelId": "6b1161ea8541f09ecb2f1d8a",
-   "kind": "reel",
-   "text": "Change the world, change the product.\n\nIn Blender, the World sets the background and environment lighting: a fixed colour, a sky model or an HDRI. For image based lighting, the manual recommends the Environment Texture node, which maps an equirectangular image around the scene. Every reflection on a glossy product comes from it.\n\nStudio HDRI or sunset?\n\nSource: Blender Manual, “World Environment”.\n\n#productrendering #blender3d #3drendering #hdri",
-   "shotlist": "Original glossy copper-and-aluminium object; same object lit by plain gray world > studio-like gradient world > warm sunset-like gradient world (procedural sky/gradient textures, no downloaded HDRIs needed); stop-motion world rotation showing reflections moving; held macro of reflection. Labels: WORLD = LIGHT, REFLECTIONS COME FROM IT, ENVIRONMENT TEXTURE. End: The world / is the light.",
-   "status": "approved",
-   "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_030-hdri-lighting/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_030-hdri-lighting/cover.png",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
-   "dueAt": "2026-12-20T06:00:00+03:00",
-   "channel": "linkedin",
-   "channelId": "6b15593f5ead0a865d3194ea",
-   "kind": "reel",
-   "text": "On glossy products, most of what you see is a reflection of the world around them.\n\nIn Blender, the World defines that environment. Its surface shader sets the background and the environment lighting, as a fixed colour, a sky model or an HDRI. For image based lighting, the manual recommends the Environment Texture node for correct equirectangular mapping.\n\nRotate the HDRI and the highlights travel across the surface. It's one of the quickest ways to find a product's best angle.\n\nWhat's your favourite lighting setup? I post render notes like this on Form Layers, @formlayers on Instagram.\n\nSource: Blender Manual, “World Environment”.\n\n#productrendering #blender3d #hdri",
-   "shotlist": "Original glossy copper-and-aluminium object; same object lit by plain gray world > studio-like gradient world > warm sunset-like gradient world (procedural sky/gradient textures, no downloaded HDRIs needed); stop-motion world rotation showing reflections moving; held macro of reflection. Labels: WORLD = LIGHT, REFLECTIONS COME FROM IT, ENVIRONMENT TEXTURE. End: The world / is the light.",
-   "status": "approved",
-   "added": "2026-12-15 new 2 Reels + 1 post/day plan, approved by Oğuz",
-   "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_030-hdri-lighting/reel.mp4",
-   "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-20_030-hdri-lighting/cover.png",
-   "title": "HDRI lighting: the world lights the product"
-  }
- ],
- "approved": "2026-12-13 by Oğuz (project thread)"
+  ],
+  "approved": "2026-12-13 by Oğuz (project thread)"
 }
