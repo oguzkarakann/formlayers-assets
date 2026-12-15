@@ -1,0 +1,4 @@
+/tmp/fl/L_hero.png|1.0,1.07,0.3,0.5|[("tag",0.3,(70,330),"FIG. 01 · ONE MOULDED PART"),("br",0.9,(30,790,380,1110)),("tag",1.2,(30,1130),"LIVING HINGE")]
+FLEX|/tmp/fl/F_10.png,/tmp/fl/F_45.png,/tmp/fl/F_80.png,/tmp/fl/F_125.png,/tmp/fl/F_160.png|3|[("tag",0.3,(70,330),"FIG. 02 · THE WEB BENDS"),("br",0.6,(540,1000,920,1420))]
+/tmp/fl/L_web.png|1.0,1.08,0.62,0.62|[("tag",0.2,(70,330),"RIGID"),("rect",0.6,(560,1030,900,1400)),("tag",0.9,(560,1420),"THIN WEB · 0.3 MM")]
+/tmp/fl/L_open.png|1.06,1.0,0.45,0.45|[("hline",0.2,560),("hline",0.4,1450),("rect",0.7,(380,700,580,1020)),("tag",1.0,(380,1040),"PP · NO PIN")]

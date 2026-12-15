@@ -1,0 +1,10 @@
+LAYER=MAKING
+T1=Matte
+T2=or gloss?
+L1=Roughness spreads the highlight.
+L2=Metallic tints it.
+SRC=SOURCE: BLENDER MANUAL
+/tmp/fl/RM_0.05.png|1.0,1.07,0.5,0.6|[("tag",0.2,(70,330),"FIG. 01 · ROUGHNESS 0.05"),("rect",0.6,(30,1240,1050,1520)),("tag",0.9,(30,1160),"SHARP, SMALL HIGHLIGHT")]
+FLEX|/tmp/fl/R_0.05.png,/tmp/fl/R_0.25.png,/tmp/fl/R_0.5.png,/tmp/fl/R_0.8.png|14|[("tag",0.2,(70,330),"FIG. 02 · ONE SLIDER")]|ROUGHNESS 0.05;ROUGHNESS 0.25;ROUGHNESS 0.50;ROUGHNESS 0.80|0
+/tmp/fl/RM_0.8.png|1.07,1.0,0.5,0.6|[("tag",0.2,(70,330),"FIG. 03 · ROUGHNESS 0.8"),("rect",0.6,(30,850,1050,1400)),("tag",0.9,(30,1420),"SOFT, WIDE HIGHLIGHT")]
+/tmp/fl/R_metal.png|1.0,1.06,0.5,0.55|[("tag",0.2,(70,330),"FIG. 04 · METALLIC 1.0"),("br",0.6,(40,470,1050,1520)),("tag",0.9,(60,1440),"TINTED BY BASE COLOUR")]

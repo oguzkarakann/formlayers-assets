@@ -1,0 +1,9 @@
+LAYER=MAKING
+T1=Distance,
+T2=not lens.
+L1=Perspective comes from where
+L2=the camera stands.
+SRC=SOURCES: PETAPIXEL · MCNEEL
+FLEX|/tmp/fl/D_24.png,/tmp/fl/D_28.png,/tmp/fl/D_32.png,/tmp/fl/D_38.png,/tmp/fl/D_45.png,/tmp/fl/D_55.png,/tmp/fl/D_65.png,/tmp/fl/D_85.png|4|[("tag",0.2,(70,330),"FIG. 01 · DOLLY ZOOM"),("br",0.5,(200,590,880,960))]|24 MM;28 MM;32 MM;38 MM;45 MM;55 MM;65 MM;85 MM|1
+/tmp/fl/DS_24.png|1.0,1.05,0.5,0.4|[("tag",0.2,(70,330),"FIG. 02 · 24 MM, CAMERA CLOSE"),("rect",0.5,(200,590,880,960)),("tag",0.8,(200,980),"SAME SIZE"),("hline",1.1,1470),("tag",1.3,(40,1390),"NEAR EDGE LOOKS BIGGER")]
+/tmp/fl/DS_85.png|1.05,1.0,0.5,0.4|[("tag",0.2,(70,330),"FIG. 03 · 85 MM, CAMERA FAR"),("rect",0.5,(200,590,880,960)),("tag",0.8,(200,980),"SAME SIZE"),("br",1.1,(30,560,1050,1540)),("tag",1.3,(60,1440),"FLATTER PERSPECTIVE")]
