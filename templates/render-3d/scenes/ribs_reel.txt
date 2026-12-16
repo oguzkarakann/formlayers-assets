@@ -1,0 +1,10 @@
+LAYER=FORM
+T1=Stiff,
+T2=not heavy.
+L1=Ribs at most 60% of the wall,
+L2=no thick sections.
+SRC=SOURCE: PROTOLABS
+/tmp/fl/R_hero.png|1.0,1.07,0.5,0.52|[("tag",0.2,(70,330),"FIG. 01 · RIB GRID"),("br",0.6,(300,660,800,1150)),("tag",0.9,(300,1180),"RIB")]
+FLEX|/tmp/fl/RG_0.png,/tmp/fl/RG_1.png,/tmp/fl/RG_2.png,/tmp/fl/RG_3.png|14|[("tag",0.2,(70,330),"FIG. 02 · RIBS, NOT THICKNESS")]|0 RIBS;2 RIBS;4 RIBS;GRID|0
+/tmp/fl/R_macro.png|1.0,1.05,0.5,0.55|[("tag",0.2,(70,330),"FIG. 03 · RIB VS WALL"),("br",0.5,(620,470,970,830)),("tag",0.8,(780,850),"WALL"),("br",1.1,(150,850,790,1090)),("tag",1.3,(100,1180),"RIB ≤ 60% OF WALL")]
+/tmp/fl/R_hero.png|1.08,1.2,0.55,0.62|[("tag",0.2,(70,420),"FIG. 04 · NO THICK WALLS"),("hline",0.5,1500)]
