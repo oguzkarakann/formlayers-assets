@@ -1,0 +1,10 @@
+LAYER=MAKING
+T1=Blur
+T2=is a choice.
+L1=Focus distance picks what stays sharp,
+L2=F-Stop sets how much the rest blurs.
+SRC=SOURCE: BLENDER MANUAL
+/tmp/fl/H_1.4.png|1.0,1.07,0.5,0.5|[("tag",0.2,(70,330),"FIG. 01 · F/1.4"),("br",0.6,(300,770,780,1000)),("tag",0.9,(300,1030),"FOCUS DISTANCE"),("tag",1.3,(70,1400),"F/1.4 · STRONG BLUR")]
+FLEX|/tmp/fl/S_1.4.png,/tmp/fl/S_2.8.png,/tmp/fl/S_5.6.png,/tmp/fl/S_11.png,/tmp/fl/S_22.png|16|[("tag",0.2,(70,330),"FIG. 02 · SAME SCENE, F-STOP ONLY"),("br",0.5,(300,770,780,1000))]|F/1.4;F/2.8;F/5.6;F/11;F/22|0
+/tmp/fl/H_16.png|1.0,1.06,0.5,0.55|[("tag",0.2,(70,330),"FIG. 03 · F/16"),("tag",0.8,(70,1400),"F/16 · MORE IN FOCUS"),("hline",0.5,1500)]
+/tmp/fl/M_1.4.png|1.0,1.08,0.45,0.5|[("tag",0.2,(70,330),"FIG. 04 · FOCUS POINT"),("br",0.6,(400,820,700,1090)),("tag",1.0,(400,1120),"FOCUS DISTANCE")]
