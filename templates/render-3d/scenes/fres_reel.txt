@@ -1,0 +1,10 @@
+LAYER=MAKING
+T1=Edges
+T2=reflect more.
+L1=Fresnel: grazing angles reflect more light,
+L2=higher IOR gives stronger edges.
+SRC=SOURCE: BLENDER MANUAL
+/tmp/fl/FH.png|1.0,1.07,0.5,0.5|[("tag",0.2,(70,330),"FIG. 01 · GLAZED PUCK"),("br",0.6,(480,790,940,1150)),("tag",1.0,(480,1180),"REFLECTION")]
+FLEX|/tmp/fl/O_82.png,/tmp/fl/O_62.png,/tmp/fl/O_44.png,/tmp/fl/O_28.png,/tmp/fl/O_15.png,/tmp/fl/O_5.png|16|[("tag",0.2,(70,330),"FIG. 02 · VIEW ANGLE ONLY")]|HEAD-ON: LESS REFLECTION;62°;44°;28°;15°;GRAZING: MORE|0
+/tmp/fl/FM.png|1.0,1.08,0.5,0.45|[("tag",0.2,(70,330),"FIG. 03 · THE RIM"),("br",0.6,(40,800,1040,1180)),("tag",1.0,(60,1210),"GRAZING: MORE"),("hline",0.5,1500)]
+FLEX|/tmp/fl/I_1.3.png,/tmp/fl/I_1.5.png,/tmp/fl/I_2.0.png|24|[("tag",0.2,(70,330),"FIG. 04 · IOR"),("tag",0.5,(70,400),"HIGHER IOR = BRIGHTER EDGES")]|IOR 1.3;IOR 1.5;IOR 2.0|0
