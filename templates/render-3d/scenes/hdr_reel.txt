@@ -1,0 +1,10 @@
+LAYER=MAKING
+T1=The world
+T2=is the light.
+L1=The World sets background and lighting;
+L2=Environment Texture wraps an HDRI around it.
+SRC=SOURCE: BLENDER MANUAL
+/tmp/fl/h/H_hero.png|1.0,1.06,0.5,0.45|[("tag",0.2,(70,330),"FIG. 01 · NO LAMPS IN THE SCENE"),("br",0.6,(330,470,780,800)),("tag",1.0,(330,820),"REFLECTIONS COME FROM THE WORLD")]
+FLEX|/tmp/fl/h/HW_gray.png,/tmp/fl/h/HW_studio.png,/tmp/fl/h/HW_sunset.png|24|[("tag",0.2,(70,330),"FIG. 02 · WORLD = LIGHT")]|GRAY WORLD;STUDIO GRADIENT;SUNSET GRADIENT|0
+FLEX|/tmp/fl/h/HR_0.png,/tmp/fl/h/HR_45.png,/tmp/fl/h/HR_90.png,/tmp/fl/h/HR_135.png,/tmp/fl/h/HR_180.png,/tmp/fl/h/HR_225.png,/tmp/fl/h/HR_270.png,/tmp/fl/h/HR_315.png|9|[("tag",0.2,(70,330),"FIG. 03 · ROTATE THE WORLD"),("tag",0.5,(70,400),"REFLECTIONS MOVE")]|WORLD 0°;45°;90°;135°;180°;225°;270°;315°|0
+/tmp/fl/h/H_mac.png|1.0,1.06,0.5,0.55|[("tag",0.2,(70,330),"FIG. 04 · IMAGE BASED LIGHTING"),("br",0.6,(150,780,950,1360)),("tag",1.0,(150,1380),"ENVIRONMENT TEXTURE")]
