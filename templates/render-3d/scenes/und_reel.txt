@@ -1,0 +1,10 @@
+LAYER=FORM
+T1=Design
+T2=for the pull.
+L1=An undercut blocks ejection. Fix it with
+L2=a new parting line, a side-action or a redesign.
+SRC=SOURCE: PROTOLABS
+/tmp/fl/u/U_hero.png|1.0,1.06,0.5,0.5|[("tag",0.2,(70,330),"FIG. 01 · TWO-HALF MOULD"),("tag",0.6,(70,640),"PULL ↑"),("tag",1.0,(70,985),"PARTING LINE")]
+FLEX|/tmp/fl/u/UA_1.png,/tmp/fl/u/UA_2.png,/tmp/fl/u/UA_3.png,/tmp/fl/u/UA_4.png,/tmp/fl/u/UA_5.png|16|[("tag",0.2,(70,330),"FIG. 02 · PIN IN THE HOLE")]|CLOSED;OPENING;OPEN;EJECT ↑;STUCK|0
+/tmp/fl/u/U_mac.png|1.0,1.08,0.45,0.5|[("tag",0.2,(70,330),"FIG. 03 · SIDE HOLE"),("br",0.6,(390,770,650,1130)),("tag",1.0,(390,1150),"UNDERCUT"),("tag",1.4,(390,1220),"NOT IN LINE WITH THE PULL")]
+FLEX|/tmp/fl/u/UB_1.png,/tmp/fl/u/UB_2.png,/tmp/fl/u/UB_3.png,/tmp/fl/u/UB_4.png,/tmp/fl/u/UB_5.png,/tmp/fl/u/UB_6.png,/tmp/fl/u/UB_7.png|13|[("tag",0.2,(70,330),"FIG. 04 · SIDE-ACTION")]|CLOSED;SIDE-ACTION OUT →;CLEAR;MOULD OPENS;MOULD OPENS;EJECT ↑;FREE|0
