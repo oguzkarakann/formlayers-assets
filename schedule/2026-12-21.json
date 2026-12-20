@@ -1,7 +1,7 @@
 {
  "week": "2026-12-21",
  "organizationId": "6b11572397ea59d3666e583a",
- "note": "Instagram only (LinkedIn stopped 2026-12-15). 21 items: 14 Reels + 4 render posts + 3 collages. All pending Oğuz's approval; schedule only entries with status \"approved\" (schedulingType automatic, mode customScheduled, dueAt +03:00). Reels as video asset with thumbnailOffset 1500, metadata.instagram {type reel, shouldShareToFeed true}; posts as image with altText; collages type post with isAiGenerated true. Files are rendered by the daily production task (day before); schedule only once URLs return 200. Max 10 scheduled posts in Buffer at once. Collage prompts are sent to Oğuz only after approval.",
+ "note": "Instagram only (LinkedIn stopped 2026-12-15). 21 items: 14 Reels + 4 render posts + 3 collages. All pending Oğuz's approval; schedule only entries with status \"approved\" (schedulingType automatic, mode customScheduled, dueAt +03:00). Reels as video asset with thumbnailOffset 1500, metadata.instagram {type reel, shouldShareToFeed true}; posts as image with altText; collages type post with isAiGenerated true. Files are rendered by the daily production task (day before); schedule only once URLs return 200. Max 10 scheduled posts in Buffer at once. Collage prompts are sent to Oğuz only after approval. | 2026-12-20: all 21 entries approved by Oğuz.",
  "posts": [
   {
    "dueAt": "2026-12-21T18:00:00+03:00",
@@ -12,14 +12,15 @@
    "title": "Ejector pins leave a fingerprint",
    "text": "Every moulded part has a fingerprint.\n\nEjector pins push a finished part out of the mould, and in some cases they leave marks. Protolabs uses round ejector pins. In most cases the ejector pads, or the marks left by them, sit on the part's non-cosmetic sides. On a textured surface, the smooth pad stands out.\n\nHave you ever spotted the circles inside a plastic part?\n\nSources: Protolabs, “Using Ejector Pins Properly on Molded Parts”.\n\n#injectionmolding #productdesign #industrialdesign #dfm",
    "shotlist": "Original hollow copper cap on a two-half mould, section view. Shots: macro of the inside of the part with two smooth round pad marks on a textured surface; stop-motion: mould closed > opening > open > pins push > part ejected; second macro at a low angle; hero of the ejected part on the pins. Labels: FIG. 01 · INSIDE FACE, SMOOTH PAD ON TEXTURE, EJECTOR PINS, NON-COSMETIC SIDE. End: Every part / has a fingerprint.",
-   "status": "pending_approval",
+   "status": "scheduled",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-21_031-ejector-pins/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-21_031-ejector-pins/cover.png",
    "instagram": {
     "type": "reel",
     "shouldShareToFeed": true
-   }
+   },
+   "bufferPostId": "6b27f2a0ba690c34a15580ec"
   },
   {
    "dueAt": "2026-12-21T19:00:00+03:00",
@@ -30,7 +31,7 @@
    "title": "Collage · Compasso d'Oro",
    "text": "A golden compass for Italian design.\n\nThe Compasso d'Oro was established in 1954 by Gio Ponti and La Rinascente. At its 29th edition in May 2026, a jury chaired by Jasper Morrison awarded projects including Philippe Malouin's Bilboquet lamp for Flos and Snøhetta's Array sofa for MDF Italia.\n\nWhich Italian object deserves a golden compass?\n\nAI-generated moodboard, not the original works.\nSource: Salone del Mobile.Milano.\n\n#compassodoro #italiandesign #industrialdesign",
    "prompt": "Create a 4:5 (1080x1350) premium editorial moodboard collage on a warm cream #F6F1E9 background with espresso (#2E211A), latte (#C9A882) and copper (#A4643C) accents, soft warm studio light and generous negative space. Arrange 6-8 unbranded, ORIGINAL objects: a sculptural cast-aluminium stovetop coffee pot with a walnut knob, a cantilevered steel-tube desk lamp with a copper shade, a moulded matte plastic stacking stool, a marble-and-brass desk clock without numerals, a folding ash-wood chair, a hand-blown glass carafe with a cork stopper, a brass drafting compass, layered with process material: pencil section sketches, foam prototypes, colour chips and a sheet of tracing paper with construction lines. Rules: no logos, no brand names, no replicas of real products, buildings or artworks, no text or letters, no people.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "images": [
     {
@@ -53,14 +54,15 @@
    "title": "Coat: one clear layer on top",
    "text": "One clear layer changes everything.\n\nIn Blender's Principled BSDF, Coat adds a layer on top of the material, for example a clearcoat, lacquer or car paint. Coat Weight sets its intensity, Coat Roughness how rough it is, and Coat IOR its reflectivity. Here the satin brown base never changes; only the coat does.\n\nWould you lacquer it or leave it satin?\n\nSources: Blender Manual, “Principled BSDF”.\n\n#blender3d #productrendering #3drender #cmf",
    "shotlist": "Original satin-brown pebble object with a thin copper base ring. Shots: stop-motion Coat Weight 0 > 0.25 > 0.5 > 0.75 > 1 (same light); macro without coat vs with coat; low edge macro of the lacquer highlight. Labels: FIG. 01 · SAME BASE, COAT WEIGHT, NO COAT, COAT 1.0 · ROUGHNESS 0.02. End: One layer / on top.",
-   "status": "pending_approval",
+   "status": "scheduled",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-21_032-coat-layer/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-21_032-coat-layer/cover.png",
    "instagram": {
     "type": "reel",
     "shouldShareToFeed": true
-   }
+   },
+   "bufferPostId": "6b27f2acba690c34a1558252"
   },
   {
    "dueAt": "2026-12-22T15:00:00+03:00",
@@ -71,7 +73,7 @@
    "title": "Béton brut: concrete that keeps its formwork",
    "text": "Concrete that keeps its memory.\n\nBéton brut, French for “raw concrete”, was Le Corbusier's term for concrete poured on site that keeps the texture of its wooden formwork. His Unité d'Habitation in Marseille, completed in 1952, is seen as a founding work of Brutalism. Critic Reyner Banham popularised the label with his 1955 essay “The New Brutalism”.\n\nRaw or painted: which do you prefer?\n\nSources: Fondation Le Corbusier; SAH Archipedia.\n\n#brutalism #architecture #lecorbusier #concrete #designhistory",
    "shotlist": "Single 1080x1350 render (or 3-slide render carousel): macro of an ORIGINAL board-marked concrete block (wood-grain imprint, small form-tie holes) with one thin copper inlay line; low raking soft light, shallow depth of field. Slides 2-3: raking-light texture macro, edge detail. No building replicas, no text in the image.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "images": [
     {
@@ -93,7 +95,7 @@
    "title": "Knit lines: where two flows meet",
    "text": "Where two flows meet, a line is born.\n\nA knit line forms when two separate plastic flows meet inside the mould. There is one downstream of every hole that goes through a part, visible or not. Knit lines can be weaker, and they range from virtually invisible to something like cracks. Placing the gate well can move them to a less critical area.\n\nWhere would you put the gate?\n\nSources: Protolabs, “Minimizing Knit Lines”.\n\n#injectionmolding #dfm #productdesign #industrialdesign",
    "shotlist": "Original flat cream plate with one through hole (top view on a dark mould half). Stop-motion fill: copper melt front advances from the gate, splits around the core pin, rejoins > faint line downstream. Macro of the line on the surface; variant with a second gate moving the line. Labels: GATE, FLOW FRONT, KNIT LINE, REDUCED STRENGTH. End: Two flows / one line.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-22_034-knit-lines/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-22_034-knit-lines/cover.png",
@@ -111,7 +113,7 @@
    "title": "Subsurface scattering: why wax glows",
    "text": "Why wax doesn't look like plastic.\n\nSubsurface scattering renders materials such as skin, milk and wax. In Blender's Principled BSDF, Subsurface Weight blends between a diffuse surface and subsurface scattering. Radius sets the average distance light scatters below the surface.\n\nWhich material do you find hardest to render?\n\nSources: Blender Manual, “Principled BSDF”.\n\n#blender3d #productrendering #3drender #materials",
    "shotlist": "Original cream wax-like block with a thin fin and a copper base disc, backlit by a warm area light. Stop-motion Subsurface Weight 0 > 0.5 > 1 (thin edges start to glow); Radius small vs large; macro of the glowing thin edge. Labels: SUBSURFACE 0, SUBSURFACE 1, RADIUS, LIGHT INSIDE. End: Light goes / below the surface.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-22_035-subsurface-scattering/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-22_035-subsurface-scattering/cover.png",
@@ -129,7 +131,7 @@
    "title": "Collage · Good Design Award (G Mark)",
    "text": "Japan has judged good design since 1957.\n\nThe Good Design Award, known as the G Mark, was established in 1957 under Japan's Ministry of International Trade and Industry. Its 2025 Grand Award went to “Temporary Housing” by Shigeru Ban Architects, IEMOTO and M.HASEGAWA.\n\nWhich everyday object would you give a G Mark?\n\nAI-generated moodboard, not the original works.\nSource: Good Design Award (g-mark.org).\n\n#gooddesignaward #japanesedesign #industrialdesign",
    "prompt": "Create a 4:5 (1080x1350) premium editorial moodboard collage on a warm cream #F6F1E9 background with espresso (#2E211A), latte (#C9A882) and copper (#A4643C) accents, soft warm studio light and generous negative space. Arrange 6-8 unbranded, ORIGINAL objects: a matte off-white rice cooker with a soft-square body, a compact cast-iron kettle with a copper lid knob, a pale ash-wood stool, a warm-grey cordless hand vacuum, a stack of glazed ceramic tea cups, a numberless round wall clock, a small timber-frame shelter module model, layered with process material: grid sketches, cardboard mock-ups and material swatches of washi paper, birch plywood and brushed aluminium. Rules: no logos, no brand names, no replicas of real products, buildings or artworks, no text or letters, no people.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "images": [
     {
@@ -152,7 +154,7 @@
    "title": "From a Navy splint to moulded plywood",
    "text": "A wartime splint, then a chair.\n\nIn 1942 the US Navy asked Charles and Ray Eames for a lightweight, inexpensive leg splint. They made it from moulded plywood, and by 1945 about 150,000 had been produced. The work helped them perfect plywood moulding, and in 1945 they returned to furniture.\n\nWhat would you make from one sheet of bent plywood?\n\nSources: V&A, “Leg splint”; The Met.\n\n#eames #designhistory #plywood #industrialdesign",
    "shotlist": "ORIGINAL plywood process only (no replica of the splint or of any Eames chair): stack of thin veneers > glue > pressed into a curved two-part mould > moulded shell. Macro of the layered edge showing the plies; copper clamp accent. Labels: 1942 · US NAVY, VENEER PLIES, HEAT + PRESSURE, 150,000 BY 1945. End: Bent for war / kept for chairs.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-23_036-eames-leg-splint/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-23_036-eames-leg-splint/cover.png",
@@ -170,7 +172,7 @@
    "title": "CNC: no sharp inside corners",
    "text": "A milled pocket can't have a sharp inside corner.\n\nEnd mills are round, so they always leave an internal radius in a pocket. The smallest possible radius equals the cutter radius. Hubs recommends corner radii of at least one third of the cavity depth, and Xometry suggests going slightly larger than the tool so it doesn't stop and pivot in the corner.\n\nDo your CAD pockets still have sharp corners?\n\nSources: Hubs, “Sharp corners in CNC machining”; Xometry.\n\n#cncmachining #dfm #productdesign #engineering",
    "shotlist": "Original aluminium block with a rectangular pocket and a copper-coated end mill. Top-down stop-motion: tool traces the pocket, corners stay round; macro of a corner radius with the cutter beside it; side view of pocket depth. Labels: CUTTER Ø, CORNER R = TOOL R, R ≥ DEPTH / 3, A BIT LARGER THAN THE TOOL. End: Round tools / round corners.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-23_037-cnc-inside-corners/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-23_037-cnc-inside-corners/cover.png",
@@ -188,7 +190,7 @@
    "title": "Shadow caustics in Cycles",
    "text": "Light that bends through glass.\n\nBlender 3.2 added shadow caustics to Cycles: the focused light patterns in the shadows of refractive objects. It is based on Manifold Next Event Estimation (MNEE) and is meant to be enabled on just a few objects. It supports up to 4 refractive caustic bounces.\n\nHave you tried caustics in Cycles?\n\nSources: Blender 3.2 Release Notes, “Cycles”.\n\n#blender3d #cycles #productrendering #3drender",
    "shotlist": "Single 1080x1350 render: original clear glass lens-shaped paperweight on cream stone, low hard key light, warm caustic focus inside the shadow; copper accent pin. Optional slide 2: same shot without caustics. No text in the image.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "images": [
     {
@@ -210,7 +212,7 @@
    "title": "Gaudí designed upside down",
    "text": "Gaudí designed upside down.\n\nFor the Colònia Güell church, Antoni Gaudí built a hanging model of cords and chains with small weights. Each hanging line settles into a curve of pure tension. Flipped over, those curves become arches and columns working in compression. Construction began in 1908, and only the crypt was finished.\n\nWhat would you design with gravity as your tool?\n\nSources: La Pedrera (Fundació Catalunya La Pedrera); Dezeen.\n\n#gaudi #architecture #structuraldesign #designhistory",
    "shotlist": "ORIGINAL abstract model (no replica of the church or crypt): thin chains hanging from a walnut board with small copper weights. Stop-motion: chains settle > slow 180° flip > the same curves become cream stone arches; macro of a chain link and weight. Labels: TENSION, FLIP, COMPRESSION, 1908 · COLÒNIA GÜELL. End: Let gravity / draw it.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-24_039-gaudi-hanging-model/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-24_039-gaudi-hanging-model/cover.png",
@@ -228,7 +230,7 @@
    "title": "Sheet metal: radius and flange",
    "text": "Sheet metal has rules before it bends.\n\nA common rule is that the smallest inside bend radius should be at least equal to the sheet thickness. Protolabs requires flanges at least 4 times the material thickness. It also notes that a 0.030 in (0.762 mm) bend radius works well on about 95% of parts.\n\nDo you design the bend or the flat pattern first?\n\nSources: Xometry, “Design Tips for Sheet Metal Bending”; Protolabs, “Sheet Metal Design Guidelines”.\n\n#sheetmetal #dfm #productdesign #engineering",
    "shotlist": "Original brushed aluminium blank on a dark press-brake die. Stop-motion bend 0° > 30° > 60° > 90°; macro of the inside radius next to the sheet thickness with copper brackets; flange length view. Labels: R ≥ T, FLANGE ≥ 4T, 0.030 IN. End: Bend / by the rules.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-24_040-sheet-metal-bend-radius/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-24_040-sheet-metal-bend-radius/cover.png",
@@ -246,7 +248,7 @@
    "title": "Bakelite: the first fully synthetic plastic",
    "text": "The first fully synthetic plastic.\n\nIn 1907 Leo Baekeland combined phenol and formaldehyde and made Bakelite. He filed the patent in July 1907; it was granted in December 1909, the year he announced it. Once set, it is hard, heat-resistant and infusible: heat can't melt it back down.\n\nWhich old Bakelite object would you redesign?\n\nSources: Science History Institute; Science Museum.\n\n#bakelite #designhistory #materials #industrialdesign",
    "shotlist": "Original dark-brown glossy phenolic knob and switch plate (no real products) with copper terminals. Stop-motion: resin powder in an open mould > closed > hard moulded part; macro of the glossy moulded edge; heat test shot (part unchanged). Labels: 1907 · PHENOL + FORMALDEHYDE, PATENT 1909, THERMOSET, WON'T REMELT. End: Set once / for good.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-25_041-bakelite/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-25_041-bakelite/cover.png",
@@ -264,7 +266,7 @@
    "title": "Collage · Aga Khan Award for Architecture",
    "text": "Architecture that serves its community.\n\nThe Aga Khan Award for Architecture was established in 1977 by the late Prince Karim Aga Khan IV and is given every three years. Its 2025 winners include Marina Tabassum Architects' Khudi Bari in Bangladesh and the Revitalisation of Historic Esna in Egypt.\n\nWhich building in your city deserves it?\n\nAI-generated moodboard, not the original works.\nSource: AKDN.\n\n#agakhanaward #architecture #communitydesign",
    "prompt": "Create a 4:5 (1080x1350) premium editorial moodboard collage on a warm cream #F6F1E9 background with espresso (#2E211A), latte (#C9A882) and copper (#A4643C) accents, soft warm studio light and generous negative space. Arrange 6-8 unbranded, ORIGINAL objects: a rammed-earth wall sample, a perforated brick screen model, a timber-and-bamboo canopy model, a lime-plaster arch fragment, a plaster courtyard-house massing model, terracotta floor tiles, a woven palm-leaf shade panel, layered with process material: plan sketches, sun-path diagrams without text, site section linework and material swatches. Rules: no logos, no brand names, no replicas of real products, buildings or artworks, no text or letters, no people.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "images": [
     {
@@ -287,7 +289,7 @@
    "title": "Anisotropic highlights",
    "text": "Brushed metal shines in lines.\n\nIn Blender's Principled BSDF, Specular › Anisotropic sets the amount of anisotropy in the reflection. Higher values give highlights stretched along the tangent direction. Anisotropic Rotation turns that direction, with 1.0 going full circle.\n\nRadial or linear brushing?\n\nSources: Blender Manual, “Principled BSDF”.\n\n#blender3d #productrendering #3drender #cmf",
    "shotlist": "Original aluminium dial with a radial tangent and a copper index mark. Stop-motion Anisotropic 0 > 0.4 > 0.8; Anisotropic Rotation sweep (highlight turns); macro of the stretched highlight. Labels: ANISOTROPIC 0, ANISOTROPIC 0.8, ROTATION, TANGENT. End: Same metal / new direction.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-25_042-anisotropic/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-25_042-anisotropic/cover.png",
@@ -305,7 +307,7 @@
    "title": "Bump or displacement? Check the silhouette",
    "text": "Look at the silhouette.\n\nIn Cycles, Bump Only changes just the surface normal used for shading. Displacement Only moves the mesh vertices, so the actual geometry changes. Displacement and Bump combines them: real displacement on a coarser mesh, with bump for the final detail.\n\nWhich do you use for knurled grips?\n\nSources: Blender Manual, “Material Settings”.\n\n#blender3d #productrendering #3drender #texturing",
    "shotlist": "Original cylindrical grip with a diamond knurl texture and copper end cap. Same texture as Bump Only vs Displacement Only, side by side; macro of the silhouette edge (smooth vs ridged); slow push-in. Labels: BUMP ONLY, DISPLACEMENT ONLY, SILHOUETTE, NORMAL vs GEOMETRY. End: Fake depth / real depth.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-26_043-bump-vs-displacement/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-26_043-bump-vs-displacement/cover.png",
@@ -323,7 +325,7 @@
    "title": "Overmolding: soft over hard",
    "text": "Soft where you hold it, hard where it works.\n\nOvermolding injects a second material over, into and around an already moulded part. The two join permanently through a mechanical bond, a chemical bond, or often both. It can improve grip while keeping the part's strength, and Protolabs recommends a mechanical interlock, like holes the overmold flows into.\n\nWhere would you add a soft-touch layer?\n\nSources: Protolabs, “Designing for Overmolding”.\n\n#overmolding #injectionmolding #productdesign #cmf",
    "shotlist": "Single 1080x1350 render (or 3-slide carousel): original tool handle with a rigid cream substrate and a copper-tone soft TPE overmold grip; slide 2 section cut showing interlock holes filled by the overmold; slide 3 macro of the material boundary. No text in the image.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "images": [
     {
@@ -345,7 +347,7 @@
    "title": "Heat-set inserts: metal threads in plastic",
    "text": "Metal threads in a plastic part.\n\nHeat-set inserts go in with a soldering iron, which heats the insert and the plastic around it. The insert is pressed into the softened plastic until it is flush. As it cools, the plastic grips it firmly. Protolabs' standard inserts are brass.\n\nDo you print threads or use inserts?\n\nSources: Protolabs, “Threading and Inserts for 3D Printing”.\n\n#3dprinting #productdesign #dfm #engineering",
    "shotlist": "Original cream 3D-printed part with a hole and a knurled brass insert. Stop-motion: hot tip lowers > insert sinks > flush; macro of knurl and flush edge; section cut showing plastic around the knurl. Labels: HEAT, PRESS, FLUSH, BRASS. End: Threads / that last.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-26_045-heat-set-inserts/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-26_045-heat-set-inserts/cover.png",
@@ -363,7 +365,7 @@
    "title": "MAYA: Most Advanced Yet Acceptable",
    "text": "Most Advanced Yet Acceptable.\n\nIndustrial designer Raymond Loewy lived by his own MAYA principle: Most Advanced Yet Acceptable. In short, push a design as far as people will still accept. His autobiography, Never Leave Well Enough Alone, came out in 1951.\n\nHow far can you push a familiar object?\n\nSources: raymondloewy.com; US National Archives, JFK Library artifacts.\n\n#raymondloewy #designhistory #industrialdesign #productdesign",
    "shotlist": "Original handheld object (generic pebble-shaped radio, no real product) morphing in 5 stop-motion stages from familiar to radical; a copper slider under it marks the MAYA point. Macro of each stage's key detail. Labels: FAMILIAR, MORE ADVANCED, TOO FAR, MAYA. End: Advanced / yet acceptable.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-27_046-loewy-maya/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-27_046-loewy-maya/cover.png",
@@ -381,7 +383,7 @@
    "title": "Bend relief: two small cuts",
    "text": "Two small cuts save the corner.\n\nA bend relief is two small incisions cut into sheet metal to free the metal between them. Without one, stretching where a bend meets an edge can cause deformation and tearing. Protolabs suggests reliefs at least 0.030 in (0.762 mm) wide.\n\nDo you add bend reliefs by default?\n\nSources: Protolabs, “Bend Relief”.\n\n#sheetmetal #dfm #productdesign #engineering",
    "shotlist": "Single 1080x1350 render (or 2-slide carousel): original brushed aluminium bracket corner with a clean bend relief slot, a copper screw as accent; slide 2: the same corner without relief, bulged and torn. No text in the image.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "images": [
     {
@@ -403,7 +405,7 @@
    "title": "The oculus: a sundial of light",
    "text": "A sundial made of concrete.\n\nRome's Pantheon was completed under Emperor Hadrian around AD 125. Its dome is about 43 m across, as tall as it is wide, and its oculus, about 9 m wide, is the only window. The disc of sunlight moves across the walls and floor during the day, like a sundial.\n\nWhere would you put the only window?\n\nSources: World History Encyclopedia; Smarthistory.\n\n#pantheon #architecture #designhistory #light",
    "shotlist": "ORIGINAL abstract light study, not a replica: a smooth cream concrete hemisphere with one round opening at the top, cut in section. Stop-motion sun path: the light disc travels across the inner wall and floor; macro of the disc edge on the concrete. Labels: c. AD 125, ~43 M DOME, ~9 M OCULUS, ONE WINDOW. End: One opening / all day.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-20 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-27_048-pantheon-oculus/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-27_048-pantheon-oculus/cover.png",
