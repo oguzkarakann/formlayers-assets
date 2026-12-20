@@ -1,0 +1,9 @@
+LAYER=MAKING
+T1=One layer
+T2=on top.
+L1=Coat adds a clear layer: clearcoat, lacquer,
+L2=car paint. Same base, only the coat changes.
+SRC=SOURCE: BLENDER MANUAL
+/tmp/fl/c/C_edge.png|1.0,1.08,0.5,0.5|[("tag",0.2,(70,330),"FIG. 01 · LACQUER EDGE")]
+FLEX|/tmp/fl/c/CA_1.png,/tmp/fl/c/CA_2.png,/tmp/fl/c/CA_3.png,/tmp/fl/c/CA_4.png,/tmp/fl/c/CA_5.png|16|[("tag",0.2,(70,330),"FIG. 02 · COAT WEIGHT")]|COAT 0;COAT 0.25;COAT 0.5;COAT 0.75;COAT 1.0|0
+FLEX|/tmp/fl/c/CA_1_crop.png,/tmp/fl/c/CA_5_crop.png|14|[("tag",0.2,(70,330),"FIG. 03 · SAME SATIN BASE")]|NO COAT;COAT 1.0 · ROUGHNESS 0.02|1

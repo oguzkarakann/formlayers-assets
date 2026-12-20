@@ -1,0 +1,9 @@
+LAYER=FORM
+T1=Every part
+T2=has a fingerprint.
+L1=Ejector pins push the part out and can leave
+L2=marks. Keep them on non-cosmetic sides.
+SRC=SOURCE: PROTOLABS
+/tmp/fl/e/E_mac.png|1.0,1.07,0.5,0.5|[("tag",0.2,(70,330),"FIG. 01 · INSIDE FACE"),("br",0.5,(430,850,650,1070)),("tag",0.9,(430,1095),"SMOOTH PAD ON TEXTURE")]
+FLEX|/tmp/fl/e/EA_1.png,/tmp/fl/e/EA_2.png,/tmp/fl/e/EA_3.png,/tmp/fl/e/EA_4.png,/tmp/fl/e/EA_5.png|16|[("tag",0.2,(70,330),"FIG. 02 · EJECTION")]|CLOSED;OPENING;OPEN;PINS PUSH ↑;EJECTED|0
+/tmp/fl/e/E_mac2.png|1.0,1.08,0.5,0.5|[("tag",0.2,(70,330),"FIG. 03 · TEXTURED OUTSIDE"),("tag",0.8,(70,1500),"COSMETIC SIDE")]
