@@ -1,0 +1,10 @@
+LAYER=MAKING
+T1=Light goes
+T2=below the surface.
+L1=Subsurface Weight blends diffuse and scattering.
+L2=Radius sets how far light travels below.
+SRC=SOURCE: BLENDER MANUAL
+/tmp/fl/s/S_hero.png|1.0,1.06,0.5,0.45|[("tag",0.2,(70,330),"FIG. 01 · BACKLIT WAX"),("br",0.6,(300,500,740,980)),("tag",1.0,(300,1000),"LIGHT INSIDE")]
+FLEX|/tmp/fl/s/SA_1.png,/tmp/fl/s/SA_2.png,/tmp/fl/s/SA_3.png,/tmp/fl/s/SA_4.png,/tmp/fl/s/SA_5.png|16|[("tag",0.2,(70,330),"FIG. 02 · SUBSURFACE WEIGHT")]|SUBSURFACE 0;SUBSURFACE 0.25;SUBSURFACE 0.5;SUBSURFACE 0.75;SUBSURFACE 1|0
+FLEX|/tmp/fl/s/SB_1.png,/tmp/fl/s/SB_2.png|14|[("tag",0.2,(70,330),"FIG. 03 · RADIUS")]|RADIUS SMALL;RADIUS LARGE|1
+/tmp/fl/s/S_mac.png|1.0,1.07,0.5,0.4|[("tag",0.2,(70,330),"FIG. 04 · THIN EDGE"),("br",0.5,(370,390,900,640)),("tag",0.9,(370,660),"THIN EDGE GLOWS")]
