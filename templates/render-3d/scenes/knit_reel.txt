@@ -1,0 +1,10 @@
+LAYER=FORM
+T1=Two flows,
+T2=one line.
+L1=A hole splits the flow. Where it rejoins,
+L2=a knit line forms. The gate decides where.
+SRC=SOURCE: PROTOLABS
+/tmp/fl/k/K_hero.png|1.25,1.32,0.6,0.64|[("tag",0.2,(70,330),"FIG. 01 · FLOW FRONT"),("br",0.6,(70,860,290,1120)),("tag",1.0,(70,1140),"FRONTS MEET"),("tag",1.4,(560,1330),"FLOW FRONT")]
+FLEX|/tmp/fl/k/KA_1.png,/tmp/fl/k/KA_2.png,/tmp/fl/k/KA_3.png,/tmp/fl/k/KA_4.png,/tmp/fl/k/KA_5.png|16|[("tag",0.2,(70,330),"FIG. 02 · ONE GATE, ONE HOLE")]|GATE;FLOW FRONT;SPLIT AT THE PIN;FRONTS REJOIN;KNIT LINE|0
+/tmp/fl/k/K_mac.png|1.12,1.2,0.5,0.56|[("tag",0.2,(70,330),"FIG. 03 · DOWNSTREAM OF THE HOLE"),("br",0.5,(230,580,540,840)),("tag",0.9,(230,860),"KNIT LINE"),("tag",1.3,(230,930),"REDUCED STRENGTH")]
+FLEX|/tmp/fl/k/KA_5.png,/tmp/fl/k/KB_1.png,/tmp/fl/k/KB_2.png,/tmp/fl/k/KB_3.png|16|[("tag",0.2,(70,330),"FIG. 04 · ADD A SECOND GATE")]|ONE GATE;SECOND GATE;FRONTS MEET;THE LINE MOVES|0
