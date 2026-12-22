@@ -1,0 +1,12 @@
+LAYER=FORM
+SH=2.5
+T1=Round tools,
+T2=round corners.
+L1=The smallest inside radius is the cutter radius.
+L2=Design the corner a bit larger than the tool.
+SRC=SOURCES: HUBS · XOMETRY
+/tmp/fl/c/hero.png|1.0,1.07,0.5,0.45|[("tag",0.2,(70,330),"FIG. 01 · END MILL, POCKET"),("br",0.5,(490,420,720,890)),("tag",0.9,(740,640),"CUTTER Ø")]
+FLEX|/tmp/fl/c/T1.png,/tmp/fl/c/T2.png,/tmp/fl/c/T3.png,/tmp/fl/c/T4.png,/tmp/fl/c/T5.png,/tmp/fl/c/T6.png,/tmp/fl/c/T7.png,/tmp/fl/c/T8.png,/tmp/fl/c/T8.png|9|[("tag",0.1,(70,310),"FIG. 02 · TOOL PATH")]|CLEARING;CLEARING;CLEARING;CLEARING;WALL PASS;WALL PASS;WALL PASS;CORNERS STAY ROUND;CORNERS STAY ROUND|0
+/tmp/fl/c/macro.png|1.0,1.07,0.6,0.45|[("tag",0.2,(70,330),"FIG. 03 · INSIDE CORNER"),("br",0.5,(540,400,840,960)),("tag",0.9,(540,985),"CORNER R = TOOL R")]
+FLEX|/tmp/fl/c/C1.png,/tmp/fl/c/C2.png|32|[("tag",0.1,(70,330),"FIG. 04 · TOOL IN THE CORNER")]|CORNER R = TOOL R;A BIT LARGER THAN THE TOOL|0
+/tmp/fl/c/side.png|1.0,1.06,0.5,0.5|[("tag",0.2,(70,330),"FIG. 05 · SECTION"),("br",0.5,(130,820,920,1190)),("tag",0.9,(130,1215),"R ≥ DEPTH / 3")]

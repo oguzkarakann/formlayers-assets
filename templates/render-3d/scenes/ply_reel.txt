@@ -1,0 +1,11 @@
+LAYER=STORY
+SH=2.5
+T1=Bent for war,
+T2=kept for chairs.
+L1=A US Navy leg splint helped the Eameses
+L2=perfect moulded plywood, then furniture.
+SRC=SOURCES: V&A · THE MET
+/tmp/fl/p/hero.png|1.0,1.08,0.5,0.45|[("tag",0.2,(70,330),"FIG. 01 · MOULDED PLYWOOD STUDY"),("tag",0.7,(70,1270),"1942 · US NAVY"),("tag",1.1,(70,1340),"BRIEF: A LIGHT LEG SPLINT")]
+FLEX|/tmp/fl/p/B1.png,/tmp/fl/p/B2.png,/tmp/fl/p/B3.png,/tmp/fl/p/B4.png,/tmp/fl/p/B5.png,/tmp/fl/p/B6.png|15|[("tag",0.1,(70,300),"FIG. 02 · TWO-PART MOULD")]|VENEER PLIES;GLUED STACK;PRESS;PRESS;HEAT + PRESSURE;MOULDED SHELL|0
+/tmp/fl/p/macro.png|1.0,1.1,0.45,0.6|[("tag",0.2,(105,385),"FIG. 03 · LAYERED EDGE"),("br",0.5,(105,985,600,1385)),("tag",0.9,(105,1410),"7 PLIES, GRAIN CROSSED")]
+/tmp/fl/p/wing.png|1.0,1.08,0.5,0.5|[("tag",0.2,(70,330),"FIG. 04 · CLAMPED"),("tag",0.7,(70,1400),"150,000 SPLINTS BY 1945")]
