@@ -1,0 +1,12 @@
+LAYER=STORY
+SH=2.3
+T1=Let gravity
+T2=draw it.
+L1=Hanging chains find the curve.
+L2=Flipped, the curve carries stone.
+SRC=SOURCES: LA PEDRERA · DEZEEN
+/tmp/fl/g/hero.png|1.0,1.07,0.5,0.13|[("tag",0.2,(70,1370),"1908 · COLÒNIA GÜELL")]
+FLEX|/tmp/fl/g/S1.png,/tmp/fl/g/S2.png,/tmp/fl/g/S3.png,/tmp/fl/g/S4.png,/tmp/fl/g/S5.png,/tmp/fl/g/S6.png,/tmp/fl/g/S6.png|8|[("tag",0.1,(70,330),"FIG. 02 · CHAINS SETTLE")]|TENSION;TENSION;TENSION;TENSION;TENSION;TENSION;TENSION|0
+/tmp/fl/g/macro.png|1.0,1.07,0.5,0.5|[("tag",0.2,(70,385),"FIG. 03 · LINK AND WEIGHT"),("br",0.5,(420,840,690,1200)),("tag",0.9,(420,1225),"PURE TENSION")]
+FLEX|/tmp/fl/g/S6.png,/tmp/fl/g/F1.png,/tmp/fl/g/F2.png,/tmp/fl/g/F3.png,/tmp/fl/g/F4.png,/tmp/fl/g/F5.png,/tmp/fl/g/F6.png,/tmp/fl/g/F6.png|9|[("tag",0.1,(70,330),"FIG. 04 · SAME CURVES")]|TENSION;FLIP;FLIP;FLIP;FLIP;FLIP;COMPRESSION;COMPRESSION|0
+/tmp/fl/g/low.png|1.0,1.06,0.5,0.5|[("tag",0.2,(70,330),"FIG. 05 · ABSTRACT STUDY"),("tag",0.8,(70,1440),"COMPRESSION")]

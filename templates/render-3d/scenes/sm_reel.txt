@@ -1,0 +1,12 @@
+LAYER=FORM
+SH=2.3
+T1=Bend
+T2=by the rules.
+L1=Inside radius at least the sheet thickness.
+L2=Flange at least four times the thickness.
+SRC=SOURCES: XOMETRY · PROTOLABS
+/tmp/fl/m/hero.png|1.0,1.07,0.35,0.5|[("tag",0.2,(70,330),"FIG. 01 · PRESS BRAKE"),("br",0.5,(190,1000,560,1250)),("tag",0.9,(590,1280),"THE BEND")]
+FLEX|/tmp/fl/m/B0.png,/tmp/fl/m/B1.png,/tmp/fl/m/B2.png,/tmp/fl/m/B3.png,/tmp/fl/m/B4.png,/tmp/fl/m/B5.png,/tmp/fl/m/B6.png,/tmp/fl/m/B7.png,/tmp/fl/m/B7.png|8|[("tag",0.1,(70,310),"FIG. 02 · ONE STROKE")]|0°;0°;15°;30°;45°;60°;75°;90°;90°|0
+/tmp/fl/m/macro.png|1.0,1.07,0.3,0.6|[("tag",0.2,(70,385),"FIG. 03 · INSIDE RADIUS, THICKNESS"),("br",0.5,(30,900,480,1440)),("tag",0.9,(510,1290),"R ≥ T")]
+/tmp/fl/m/in.png|1.0,1.06,0.5,0.5|[("tag",0.2,(70,330),"FIG. 04 · COMMON RADIUS"),("tag",0.8,(70,1400),"0.030 IN = 0.762 MM")]
+/tmp/fl/m/flange.png|1.0,1.06,0.5,0.5|[("tag",0.2,(70,330),"FIG. 05 · FLANGE LENGTH"),("br",0.5,(25,545,575,1385)),("tag",0.9,(70,1420),"FLANGE ≥ 4T")]
