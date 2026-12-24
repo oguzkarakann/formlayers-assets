@@ -1,0 +1,12 @@
+LAYER=MAKING
+SH=2.3
+T1=Same metal,
+T2=new direction.
+L1=Anisotropic stretches the highlight
+L2=along the tangent. Rotation turns it.
+SRC=SOURCE: BLENDER MANUAL, PRINCIPLED BSDF
+/tmp/fl/a/hero.png|1.0,1.07,0.5,0.13|[("tag",0.2,(70,310),"FIG. 01 · BRUSHED DIAL")]
+FLEX|/tmp/fl/a/A1.png,/tmp/fl/a/A1.png,/tmp/fl/a/A2.png,/tmp/fl/a/A3.png,/tmp/fl/a/A4.png,/tmp/fl/a/A5.png,/tmp/fl/a/A5.png|10|[("tag",0.1,(70,330),"FIG. 02 · SAME LIGHT, SAME METAL")]|ANISOTROPIC 0;ANISOTROPIC 0;ANISOTROPIC 0.2;ANISOTROPIC 0.4;ANISOTROPIC 0.6;ANISOTROPIC 0.8;ANISOTROPIC 0.8|0
+/tmp/fl/a/macro.png|1.0,1.07,0.5,0.13|[("tag",0.2,(70,330),"FIG. 03 · STRETCHED HIGHLIGHT"),("tag",0.8,(70,1370),"TANGENT · RADIAL")]
+FLEX|/tmp/fl/a/A5.png,/tmp/fl/a/R1.png,/tmp/fl/a/R2.png,/tmp/fl/a/R3.png,/tmp/fl/a/R4.png,/tmp/fl/a/R5.png,/tmp/fl/a/A5.png,/tmp/fl/a/R1.png,/tmp/fl/a/R2.png,/tmp/fl/a/R3.png,/tmp/fl/a/R4.png,/tmp/fl/a/R5.png,/tmp/fl/a/A5.png|6|[("tag",0.1,(70,330),"FIG. 04 · HIGHLIGHT TURNS")]|ROTATION 0;ROTATION 0.08;ROTATION 0.17;ROTATION 0.25;ROTATION 0.33;ROTATION 0.42;ROTATION 0.5;ROTATION 0.58;ROTATION 0.67;ROTATION 0.75;ROTATION 0.83;ROTATION 0.92;ROTATION 1.0|0
+/tmp/fl/a/edge.png|1.0,1.06,0.5,0.13|[("tag",0.2,(70,330),"FIG. 05 · INDEX MARK"),("br",0.5,(200,770,470,1010))]
