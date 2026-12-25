@@ -1,0 +1,25 @@
+o/01.png om.py post P
+b/hero.png bd.py hero H pair
+b/R1.png bd.py spin L pair 0
+b/R2.png bd.py spin L pair .125
+b/R3.png bd.py spin L pair .25
+b/R4.png bd.py spin L pair .375
+b/R5.png bd.py spin L pair .5
+b/R6.png bd.py spin L pair .625
+b/R7.png bd.py spin L pair .75
+b/R8.png bd.py spin L pair .875
+b/mbump.png bd.py mbump H pair
+b/mdisp.png bd.py mdisp H pair
+b/cut.png bd.py cut H cut
+h/hero.png hs.py hero H full 1
+h/S1.png hs.py seq L half 0 .9
+h/S2.png hs.py seq L half 0 .35
+h/S3.png hs.py seq L half 0 0
+h/S4.png hs.py seq L half .25 0
+h/S5.png hs.py seq L half .5 0
+h/S6.png hs.py seq L half .75 0
+h/S7.png hs.py seq L half 1 0
+h/S8.png hs.py seq L half 1 .6
+h/knurl.png hs.py knurl H loose
+h/flush.png hs.py flush H full 1
+h/sect.png hs.py sect H cutall 1

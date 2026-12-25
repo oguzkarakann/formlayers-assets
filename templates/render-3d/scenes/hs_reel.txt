@@ -1,0 +1,12 @@
+LAYER=FORM
+SH=2.15
+T1=Threads
+T2=that last.
+L1=Heat softens the plastic around the insert.
+L2=As it cools, it grips the brass firmly.
+SRC=SOURCE: PROTOLABS, THREADING AND INSERTS
+/tmp/fl/h/hero.png|1.0,1.04,0.5,0.13|[("tag",0.2,(70,330),"FIG. 01 · HEAT-SET INSERT"),("br",0.6,(330,1220,860,1840))]
+FLEX|/tmp/fl/h/S1.png,/tmp/fl/h/S2.png,/tmp/fl/h/S3.png,/tmp/fl/h/S3.png,/tmp/fl/h/S4.png,/tmp/fl/h/S5.png,/tmp/fl/h/S6.png,/tmp/fl/h/S7.png,/tmp/fl/h/S7.png,/tmp/fl/h/S8.png,/tmp/fl/h/S8.png|9|[("tag",0.1,(70,330),"FIG. 02 · HALF SECTION")]|HEAT;HEAT;HEAT;HEAT;PRESS;PRESS;PRESS;FLUSH;FLUSH;FLUSH;FLUSH|0
+/tmp/fl/h/knurl.png|1.0,1.07,0.5,0.13|[("tag",0.2,(70,330),"FIG. 03 · KNURLED BANDS"),("tag",0.8,(70,1370),"BRASS")]
+/tmp/fl/h/flush.png|1.0,1.07,0.5,0.13|[("tag",0.2,(70,330),"FIG. 04 · FLUSH WITH THE TOP"),("br",0.5,(70,640,1010,1120))]
+/tmp/fl/h/sect.png|1.0,1.06,0.5,0.13|[("tag",0.2,(70,330),"FIG. 05 · PLASTIC FILLS THE KNURL"),("br",0.5,(130,520,960,1350)),("tag",0.9,(70,1390),"METAL THREADS")]
