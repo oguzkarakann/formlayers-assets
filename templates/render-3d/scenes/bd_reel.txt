@@ -1,0 +1,12 @@
+LAYER=MAKING
+SH=2.2
+T1=Fake depth,
+T2=real depth.
+L1=Bump only changes the shading normal.
+L2=Displacement moves the actual mesh.
+SRC=SOURCE: BLENDER MANUAL, MATERIAL SETTINGS
+/tmp/fl/b/hero.png|1.0,1.06,0.5,0.13|[("tag",0.2,(70,330),"FIG. 01 · SAME TEXTURE, TWO GRIPS"),("tag",0.7,(70,1370),"BUMP"),("tag",0.9,(650,1370),"DISPLACEMENT")]
+FLEX|/tmp/fl/b/R1.png,/tmp/fl/b/R2.png,/tmp/fl/b/R3.png,/tmp/fl/b/R4.png,/tmp/fl/b/R5.png,/tmp/fl/b/R6.png,/tmp/fl/b/R7.png,/tmp/fl/b/R8.png,/tmp/fl/b/R1.png,/tmp/fl/b/R2.png,/tmp/fl/b/R3.png,/tmp/fl/b/R4.png,/tmp/fl/b/R5.png,/tmp/fl/b/R6.png,/tmp/fl/b/R7.png,/tmp/fl/b/R8.png,/tmp/fl/b/R1.png,/tmp/fl/b/R2.png,/tmp/fl/b/R3.png,/tmp/fl/b/R4.png,/tmp/fl/b/R5.png,/tmp/fl/b/R6.png,/tmp/fl/b/R7.png,/tmp/fl/b/R8.png|4|[("tag",0.1,(70,310),"FIG. 02 · WATCH THE SILHOUETTE"),("br",0.5,(330,630,740,1330)),("tag",0.8,(70,1440),"BUMP ONLY"),("tag",1.0,(660,1440),"DISPLACEMENT ONLY")]||0
+/tmp/fl/b/mbump.png|1.0,1.06,0.5,0.13|[("tag",0.2,(70,310),"FIG. 03 · BUMP ONLY"),("br",0.5,(700,860,930,1330)),("tag",0.8,(70,1370),"EDGE STAYS SMOOTH")]
+/tmp/fl/b/mdisp.png|1.0,1.06,0.5,0.13|[("tag",0.2,(70,310),"FIG. 04 · DISPLACEMENT ONLY"),("br",0.5,(760,860,960,1330)),("tag",0.8,(70,1370),"EDGE IS RIDGED")]
+/tmp/fl/b/cut.png|1.0,1.06,0.5,0.13|[("tag",0.2,(70,330),"FIG. 05 · CUT IN HALF"),("tag",0.6,(70,1370),"NORMAL"),("tag",0.9,(620,1370),"GEOMETRY")]
