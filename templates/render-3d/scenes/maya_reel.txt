@@ -1,0 +1,13 @@
+LAYER=STORY
+SH=1.65
+T1=Advanced,
+T2=yet acceptable.
+L1=Push the design as far as
+L2=people will still accept it.
+SRC=SOURCE: RAYMONDLOEWY.COM
+/tmp/fl/m/hero.png|1.0,1.05,0.5,0.13|[("tag",0.2,(70,330),"FIG. 01 · LOEWY'S MAYA PRINCIPLE"),("br",0.6,(650,1060,960,1380))]
+FLEX|/tmp/fl/m/S0.png,/tmp/fl/m/S0.png,/tmp/fl/m/S.5.png,/tmp/fl/m/S1.png,/tmp/fl/m/S1.png,/tmp/fl/m/S1.5.png,/tmp/fl/m/S2.png,/tmp/fl/m/S2.png,/tmp/fl/m/S2.5.png,/tmp/fl/m/S3.png,/tmp/fl/m/S3.png,/tmp/fl/m/S3.5.png,/tmp/fl/m/S4.png,/tmp/fl/m/S4.png,/tmp/fl/m/S3.5.png,/tmp/fl/m/S3.png,/tmp/fl/m/S3.png,/tmp/fl/m/S3.png|6|[("tag",0.1,(70,330),"FIG. 02 · ONE RADIO, FIVE STAGES")]|FAMILIAR;FAMILIAR;MORE ADVANCED;MORE ADVANCED;MORE ADVANCED;MORE ADVANCED;MORE ADVANCED;MORE ADVANCED;MORE ADVANCED;MORE ADVANCED;MORE ADVANCED;TOO FAR;TOO FAR;TOO FAR;TOO FAR;MAYA;MAYA;MAYA|0
+/tmp/fl/m/fam.png|1.0,1.06,0.5,0.13|[("tag",0.2,(70,1370),"FIG. 03 · FAMILIAR"),("br",0.5,(410,800,970,1370))]
+/tmp/fl/m/dial2.png|1.0,1.06,0.5,0.13|[("tag",0.2,(70,1370),"FIG. 04 · SAME DIAL, NEW BODY")]
+/tmp/fl/m/far.png|1.0,1.06,0.5,0.13|[("tag",0.2,(70,1370),"FIG. 05 · TOO FAR"),("br",0.5,(440,770,770,1100))]
+/tmp/fl/m/slide.png|1.0,1.05,0.5,0.13|[("tag",0.2,(70,1370),"MAYA"),("br",0.5,(400,1180,740,1470))]
