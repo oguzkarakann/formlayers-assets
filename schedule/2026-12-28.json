@@ -1,7 +1,7 @@
 {
  "week": "2026-12-28",
  "organizationId": "6b11572397ea59d3666e583a",
- "note": "Instagram only (LinkedIn stopped 2026-12-15). 21 items: 14 Reels + 4 render posts + 3 collages. All pending Oğuz's approval; schedule only entries with status \"approved\" (schedulingType automatic, mode customScheduled, dueAt +03:00). Reels as video asset with thumbnailOffset 1500, metadata.instagram {type reel, shouldShareToFeed true}; posts as image with altText; collages type post with isAiGenerated true. Files are rendered by the daily production task (day before); schedule only once URLs return 200. Max 10 scheduled posts in Buffer at once. Collage prompts are sent to Oğuz only after approval.",
+ "note": "Instagram only (LinkedIn stopped 2026-12-15). 21 items: 14 Reels + 4 render posts + 3 collages. All pending Oğuz's approval; schedule only entries with status \"approved\" (schedulingType automatic, mode customScheduled, dueAt +03:00). Reels as video asset with thumbnailOffset 1500, metadata.instagram {type reel, shouldShareToFeed true}; posts as image with altText; collages type post with isAiGenerated true. Files are rendered by the daily production task (day before); schedule only once URLs return 200. Max 10 scheduled posts in Buffer at once. Collage prompts are sent to Oğuz only after approval. | 2026-12-27: all 21 entries approved by Oğuz.",
  "posts": [
   {
    "dueAt": "2026-12-28T18:00:00+03:00",
@@ -12,14 +12,15 @@
    "title": "Countersink or counterbore?",
    "text": "Two holes. Two ways to hide a screw head.\n\nA countersink is a cone-shaped hole, so a screw with a conical head sits flush with the surface. A counterbore is a cylindrical, flat-bottomed hole that holds a socket or hex-head cap screw. Xometry lists 82° and 90° as the most common countersink angles. Match the cone to the screw head.\n\nWhich one do you specify more often?\n\nSources: Xometry, “Countersink vs. Counterbore Holes”.\n\n#productdesign #engineeringdesign #cnc #dfm #industrialdesign",
    "shotlist": "Original brushed-aluminium plate with a countersunk hole (left) and a counterbored hole (right), two copper screws (flat conical head, socket cap head). Shots: 3/4 hero, both heads flush; stop-motion both screws lowering into their holes; macro countersunk head; macro counterbore step; half-section side view, cone vs flat step. Labels: FIG. 01 · TWO HOLES, TWO HEADS; CLEARANCE HOLE > FLUSH; COUNTERSINK · CONE; COUNTERBORE · FLAT STEP; SECTION. End: Cone / or step?",
-   "status": "pending_approval",
+   "status": "scheduled",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-28_049-countersink-counterbore/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-28_049-countersink-counterbore/cover.png",
    "instagram": {
     "type": "reel",
     "shouldShareToFeed": true
-   }
+   },
+   "bufferPostId": "6b310d77d030968943832841"
   },
   {
    "dueAt": "2026-12-28T19:00:00+03:00",
@@ -30,7 +31,7 @@
    "title": "Collage · iF Design Award",
    "text": "74 golds, one night in Berlin.\n\nThe iF Design Award 2026 ceremony took place in Berlin on 27 April 2026. Among its 74 gold winners across 93 categories were Fujitsu's Carbon Cakes and Taiwan Railway's “9:28 am – Eternal Love in Light”.\n\nWhich object would you send to iF?\n\nAI-generated moodboard, not the original works.\nSource: STIR, “iF Design Award 2026 examined what it means to design in the age of AI”.\n\n#ifdesignaward #industrialdesign #productdesign",
    "prompt": "Create a 4:5 (1080x1350) premium editorial moodboard collage on a warm cream #F6F1E9 background with espresso (#2E211A), latte (#C9A882) and copper (#A4643C) accents, soft warm studio light and generous negative space. Arrange 6-8 unbranded, ORIGINAL objects: a matte ceramic table lamp with a copper toggle, a modular aluminium bookshelf speaker with a fabric front, a cordless kettle with a walnut handle, a folding cycling helmet in cream, a felt acoustic tile sample, a cast-iron trivet with a radial pattern, a numberless wristwatch on a leather strap, layered with process material: pencil sketches, foam or card prototypes, colour and material chips and a sheet of tracing paper with construction lines. Rules: no logos, no brand names, no replicas of real products, buildings or artworks, no text or letters, no people.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "images": [
     {
@@ -53,14 +54,15 @@
    "title": "Bigger light, softer shadow",
    "text": "Same light, same power. Only its size changes.\n\nSoftness of light increases with the size of the light source. A source that is small compared to the subject gives hard light and crisp shadows. A large one wraps around the subject and leaves soft, fuzzy shadow edges. Here a Cycles area light keeps its power while its size grows from 0.05 to 4.\n\nHard or soft shadows for product shots?\n\nSources: Wikipedia, “Hard and soft light”.\n\n#blender3d #productrendering #lighting #3drender #cycles",
    "shotlist": "Original set: brushed-aluminium pin, cream stone cube, copper sphere on a cream stone floor. One area light, same power, size 0.05 > 0.2 > 0.5 > 1 > 2 > 4. Shots: hero; stop-motion of the six sizes (high angle, shadows on the floor); macro of the shadow edge hard vs soft; low hero with soft light. Labels: FIG. 01 · ONE AREA LIGHT; SIZE 0.05 ... SIZE 4; PENUMBRA; SAME POWER. End: Bigger light, / softer shadow.",
-   "status": "pending_approval",
+   "status": "scheduled",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-28_050-light-size-shadows/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-28_050-light-size-shadows/cover.png",
    "instagram": {
     "type": "reel",
     "shouldShareToFeed": true
-   }
+   },
+   "bufferPostId": "6b310d78bdeb193644b5251a"
   },
   {
    "dueAt": "2026-12-29T15:00:00+03:00",
@@ -71,7 +73,7 @@
    "title": "Kintsugi: the repair that shows",
    "text": "A repair that doesn't hide the crack.\n\nKintsugi mends broken pottery with urushi lacquer dusted or mixed with powdered gold. The break becomes part of the object's story. One theory, best treated as legend, says it may have begun in the late 15th century, when shogun Ashikaga Yoshimasa sent a damaged Chinese tea bowl back to China and it returned held with metal staples.\n\nWould you keep the scar or hide it?\n\nSources: Wikipedia, “Kintsugi”; The Met, tea bowl with gold lacquer repairs.\n\n#kintsugi #designhistory #ceramics #craft",
    "shotlist": "Single 1080x1350 render: an ORIGINAL cream stoneware bowl, broken and rejoined along a thin copper-gold lacquer seam (copper stands in for gold); low macro angle, soft studio light, shallow depth of field, cream stone surface. No text in the image.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "images": [
     {
@@ -93,7 +95,7 @@
    "title": "Form ever follows function",
    "text": "Three famous words. Most people quote them short.\n\nIn March 1896, Louis Sullivan published “The Tall Office Building Artistically Considered” in Lippincott's Magazine. His line: “form ever follows function, and this is the law.” He compared the tall office building to a column: a base for the lower floors, a shaft of identical office tiers, and a capital for the attic.\n\nDoes form still follow function in your work?\n\nSources: Louis H. Sullivan, Lippincott's Magazine, 1896 (Internet Archive); Wikiquote.\n\n#architecture #designhistory #formfollowsfunction #louissullivan",
    "shotlist": "Original abstract tower massing (no real building) in brushed aluminium and cream stone, thin copper band at the attic. Shots: low hero; stop-motion base > repeated office tiers > attic; macro of the repeating floor bands; macro of the attic with copper band. Labels: FIG. 01 · TALL OFFICE BUILDING, 1896; BASE; SHAFT · OFFICE TIERS; CAPITAL · ATTIC. End: Form ever / follows function.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-29_052-form-follows-function/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-29_052-form-follows-function/cover.png",
@@ -111,7 +113,7 @@
    "title": "The 45° rule in 3D printing",
    "text": "Why some overhangs print and others sag.\n\nMost FDM printers can handle overhangs up to about 45 degrees without supports. Steeper overhangs usually need them, because each new layer needs enough of the layer below to rest on. It's a rule of thumb, not a hard limit: strong cooling can push it further.\n\nWhat's the steepest overhang you've printed?\n\nSources: Snapmaker, “The 45-Degree Rule in 3D Printing”; Onshape, “Top 5 Design Tips for 3D Printing”.\n\n#3dprinting #fdm #productdesign #dfam #industrialdesign",
    "shotlist": "Original layered test piece in cream filament with overhang steps at 30/45/60/75°, copper nozzle. Shots: stop-motion layers building up; macro of the clean 45° overhang (layer lines); macro of the 75° step drooping; hero with angle gauge lines. Labels: FIG. 01 · FDM LAYERS; 30° · 45° · 60° · 75°; SUPPORTS NEEDED; RULE OF THUMB. End: Mind / the 45.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-29_053-overhang-45/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-29_053-overhang-45/cover.png",
@@ -129,7 +131,7 @@
    "title": "Collage · Red Dot",
    "text": "Essen, 7 July 2026.\n\nThe Red Dot Award: Product Design 2026 winners gathered in Essen on 7 July 2026, starting at the Aalto Theater. Its Best of the Best products came from 20 countries, and the museum's 2026 show includes Honda's UNI-ONE and KUKA's KR IONTEC robot.\n\nWhich product would you give a red dot?\n\nAI-generated moodboard, not the original works.\nSource: Red Dot (red-dot.org).\n\n#reddotaward #productdesign #industrialdesign",
    "prompt": "Create a 4:5 (1080x1350) premium editorial moodboard collage on a warm cream #F6F1E9 background with espresso (#2E211A), latte (#C9A882) and copper (#A4643C) accents, soft warm studio light and generous negative space. Arrange 6-8 unbranded, ORIGINAL objects: a cream robotic arm segment model with copper joint covers, a numberless steel wristwatch, an ash guitar body blank, a cordless drill in matte cream, a ceramic ultrasonic humidifier, a compact bicycle rear light, a stone-and-steel kitchen scale, layered with process material: pencil sketches, foam or card prototypes, colour and material chips and a sheet of tracing paper with construction lines. Rules: no logos, no brand names, no replicas of real products, buildings or artworks, no text or letters, no people.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "images": [
     {
@@ -152,7 +154,7 @@
    "title": "AgX: bright colours go to white",
    "text": "Why bright colours turn white in your render.\n\nBlender 4.0 replaced Filmic with AgX as the default view transform in new files. AgX handles over-exposed areas better than Filmic. Very bright colours go towards white, similar to real cameras. Here one copper light is pushed brighter, step by step.\n\nStandard, Filmic or AgX: which do you render with?\n\nSources: Blender 4.0 Release Notes, “Color Management”.\n\n#blender3d #agx #colormanagement #3drender #productrendering",
    "shotlist": "Original frosted-glass cylinder lamp with a glowing copper-tinted core on cream stone. Shots: stop-motion exposure ramp +0 > +2 > +4 > +6, split frame Standard vs AgX; macro of the highlight (Standard: flat saturated orange, AgX: rolls to white); hero. Labels: FIG. 01 · SAME SCENE; STANDARD; AGX; +4 EV. End: Bright goes / to white.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-30_054-agx-highlights/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-30_054-agx-highlights/cover.png",
@@ -170,7 +172,7 @@
    "title": "The parting line",
    "text": "Every moulded part has a seam. Designers decide where.\n\nA parting line forms where the two mould halves meet, so any mismatch in the mould leaves a seam. Protolabs recommends placing it on a sharp edge, where the seam is camouflaged. Its position also sets the mould's opening direction and affects draft and cost.\n\nCan you spot the parting line on the object nearest you?\n\nSources: Protolabs, “Planning for Parting Lines in Injection Molding”.\n\n#injectionmolding #productdesign #dfm #industrialdesign",
    "shotlist": "Original cream plastic soap-bar-like housing in a two-half aluminium mould, copper guide pins. Shots: stop-motion mould closed > opening > open > part out; macro of the fine seam on a sharp edge; macro of the same seam on a curved face (visible); hero. Labels: FIG. 01 · TWO HALVES; PARTING LINE; ON A SHARP EDGE; OPENING DIRECTION. End: Hide it / on an edge.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-30_055-parting-line/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-30_055-parting-line/cover.png",
@@ -188,7 +190,7 @@
    "title": "Knurling: grip you can see",
    "text": "Grip you can see.\n\nKnurling forms a pattern of straight, angled or crossed lines on a surface. Knurl rolling, the more common method, presses it in with very hard rollers; knurls can also be cut. Straight, angled and diamond patterns are all common. All of it is there to give fingers a better grip.\n\nStraight or diamond?\n\nSources: Wikipedia, “Knurling”.\n\n#knurling #machining #productdesign #cmf #industrialdesign",
    "shotlist": "Single 1080x1350 render: macro of an ORIGINAL brushed-aluminium knob with a diamond-knurled band and a thin copper index ring; raking soft light across the knurl, shallow depth of field. Optional slides 2-3: straight knurl, angled knurl. No text in the image.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "images": [
     {
@@ -210,7 +212,7 @@
    "title": "Brunelleschi's dome without a wooden frame",
    "text": "A dome built without a wooden frame beneath it.\n\nWork on the dome of Florence Cathedral began around 1420 and finished in 1436. Filippo Brunelleschi built it without a fixed centring, the temporary wooden framework domes were usually built on. Its bricks were laid in a herringbone pattern that helped carry the weight of freshly laid courses.\n\nWhich structure amazes you most?\n\nSources: World History Encyclopedia, “Filippo Brunelleschi”; Wikipedia, “Florence Cathedral”.\n\n#architecture #brunelleschi #renaissance #designhistory",
    "shotlist": "Original curved masonry segment (not a replica of the Duomo): cream bricks rising in courses with copper vertical 'herringbone' bricks. Shots: stop-motion courses spiralling up with no frame below; macro of the herringbone pattern; low hero of the curving shell; top view. Labels: FIG. 01 · NO CENTRING; HERRINGBONE BRICKS; 1420–1436; SELF-SUPPORTING COURSES. End: No frame, / just bricks.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-31_057-brunelleschi-dome/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-31_057-brunelleschi-dome/cover.png",
@@ -228,7 +230,7 @@
    "title": "Thin film interference",
    "text": "One thin layer, a whole spectrum.\n\nBlender 4.2 added physically accurate thin film interference to the Principled BSDF, for specular reflection and transmission. In 4.2 it applied only to dielectric materials and was not yet supported in EEVEE. Here only the film thickness changes.\n\nGlass, coatings or bubbles: where would you use it?\n\nSources: Blender 4.2 LTS Release Notes, “Cycles”.\n\n#blender3d #cycles #3drender #shading",
    "shotlist": "Original clear glass sphere and a glass dish on cream stone, copper base ring. Shots: stop-motion film thickness 0 > 200 > 400 > 600 > 800 nm; macro of the colour bands; hero. Labels: FIG. 01 · PRINCIPLED BSDF; THIN FILM THICKNESS; DIELECTRIC ONLY; CYCLES. End: One thin / layer.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-31_058-thin-film/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-31_058-thin-film/cover.png",
@@ -246,7 +248,7 @@
    "title": "Aluminium extrusion: one shape, any length",
    "text": "One shape, any length.\n\nIn aluminium extrusion, a billet softened by heat is forced through a precision opening called a die. The die opening has the size and shape of the final product's cross-section. So what comes out carries that section along its whole length.\n\nWhat profile would you design?\n\nSources: Aluminum Extruders Council, “Aluminum Extrusion Backgrounder”.\n\n#extrusion #aluminium #manufacturing #productdesign #industrialdesign",
    "shotlist": "Original steel die plate with a slotted heat-sink-like opening, copper-tinted hot billet, brushed aluminium profile emerging. Shots: stop-motion profile pushing out of the die; macro of the die opening; macro of the cut profile end; hero of profiles cut to length. Labels: FIG. 01 · BILLET; DIE; SAME CROSS-SECTION; PROFILE. End: One shape, / any length.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2027-01-01_059-aluminium-extrusion/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2027-01-01_059-aluminium-extrusion/cover.png",
@@ -264,7 +266,7 @@
    "title": "Collage · Pritzker Prize",
    "text": "Architecture's top prize went to Chile.\n\nChilean architect Smiljan Radić Clarke is the 55th Pritzker laureate. His works include Restaurant Mestizo (Santiago, 2006), Chile Antes de Chile (Santiago, 2013) and the 2014 Serpentine Pavilion in London.\n\nWhich of his works would you visit?\n\nAI-generated moodboard, not the original works.\nSource: Wallpaper*.\n\n#pritzkerprize #architecture #smiljanradic",
    "prompt": "Create a 4:5 (1080x1350) premium editorial moodboard collage on a warm cream #F6F1E9 background with espresso (#2E211A), latte (#C9A882) and copper (#A4643C) accents, soft warm studio light and generous negative space. Arrange 6-8 unbranded, ORIGINAL objects: a translucent paper lantern-like pavilion model, a rough granite stone, a thin timber frame model, a woven straw panel, a board-marked concrete block, a cork-and-steel stool, a folded card roof study, layered with process material: pencil sketches, foam or card prototypes, colour and material chips and a sheet of tracing paper with construction lines. Rules: no logos, no brand names, no replicas of real products, buildings or artworks, no text or letters, no people.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "images": [
     {
@@ -287,7 +289,7 @@
    "title": "Light linking",
    "text": "One light, one object. The rest ignores it.\n\nBlender 4.0 added light linking to Cycles: lights can be set to affect only specific objects in the scene. Shadow linking also controls which objects block a light. It lets you add a highlight to one part without touching the rest of the set.\n\nRim light or highlight: where would you use it?\n\nSources: Blender 4.0 Release Notes, “Cycles”.\n\n#blender3d #cycles #lighting #productrendering",
    "shotlist": "Original set: aluminium cylinder, cream block, copper ring. Shots: stop-motion one strip light linked off > linked to the ring only > linked to all; macro of the ring highlight while the block stays unchanged; hero. Labels: FIG. 01 · ONE STRIP LIGHT; LINKED: RING ONLY; SHADOW LINKING; CYCLES 4.0. End: Light only / what matters.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2027-01-01_060-light-linking/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2027-01-01_060-light-linking/cover.png",
@@ -305,7 +307,7 @@
    "title": "Fuller's geodesic patent",
    "text": "A sphere of triangles, patented in 1954.\n\nR. Buckminster Fuller applied for a patent titled “Building Construction” in December 1951. US Patent 2,682,235 was granted on 29 June 1954 and is known as his geodesic patent. The dome divides a sphere into triangles, and a triangle can't change shape without changing a side.\n\nWould you live under a geodesic dome?\n\nSources: US Patent 2,682,235 (Spherical Atlas transcription).\n\n#buckminsterfuller #geodesicdome #architecture #designhistory",
    "shotlist": "Original geodesic hemisphere model: brushed aluminium struts, copper hubs, on cream stone. Shots: stop-motion triangles assembling into the dome; macro of a copper hub with six struts; triangle vs square frame under load (square skews, triangle holds); hero. Labels: FIG. 01 · US 2,682,235; TRIANGULATED; HUB; 1954. End: Triangles / hold their shape.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2027-01-02_061-geodesic-patent/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2027-01-02_061-geodesic-patent/cover.png",
@@ -323,7 +325,7 @@
    "title": "Sheen: the microfiber layer",
    "text": "The soft glow on fabric is a layer of its own.\n\nIn Blender 4.0, Sheen in the Principled BSDF uses a new microfiber shading model and is the top layer, above emission and coat. It has traditionally been used for fuzzy cloth. Now it can also be used for dust on any material.\n\nCloth or dust: where have you used sheen?\n\nSources: Blender 4.0 Release Notes, “Shading & Texturing”.\n\n#blender3d #shading #3drender #productrendering #cmf",
    "shotlist": "Single 1080x1350 render: an ORIGINAL felt-covered cushion pad on a brushed-aluminium base with a copper stitched edge; grazing back light shows the soft sheen at the silhouette; macro, shallow depth of field. No text in the image.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "images": [
     {
@@ -345,7 +347,7 @@
    "title": "Anodizing: colour inside the oxide",
    "text": "The colour on anodized aluminium isn't paint.\n\nAnodizing is an electrolytic process that makes aluminium's oxide layer thicker. The new layer is porous, so dye can enter the pores. Sealing then closes them as the oxide expands. The colour ends up in the oxide itself.\n\nWhich anodized colour would you pick?\n\nSources: Xometry, “Aluminum Anodizing”.\n\n#anodizing #aluminium #cmf #productdesign #manufacturing",
    "shotlist": "Original aluminium cylinder cap; section macro of the surface layers. Shots: stop-motion bare > oxide grows > pores > dyed copper > sealed; macro section (pores as tiny tubes filling with copper dye); hero of the finished copper-anodized cap beside a bare one. Labels: FIG. 01 · ALUMINIUM; OXIDE LAYER; PORES TAKE DYE; SEALED. End: Colour / in the surface.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2027-01-02_063-anodizing/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2027-01-02_063-anodizing/cover.png",
@@ -363,7 +365,7 @@
    "title": "Frei Otto and soap films",
    "text": "He let soap bubbles shape the roof.\n\nFrei Otto ran experiments with soap bubbles at the Institute for Lightweight Structures. His curving forms were influenced by tents, soap bubbles and umbrellas. The stadium for the 1972 Munich Olympic Games was designed with Günter Behnisch. Otto received the Pritzker Prize in 2015.\n\nCould nature design your next form?\n\nSources: Dezeen, “Frei Otto: a life in projects”; Wikipedia, “Frei Otto”.\n\n#freiotto #architecture #formfinding #designhistory",
    "shotlist": "Original wire frame with copper posts on cream stone; iridescent soap-film membrane stretched between them (no replica of Munich). Shots: stop-motion posts rising and the film re-forming; macro of the film surface; macro of a copper post tip; hero. Labels: FIG. 01 · SOAP FILM; LIGHTWEIGHT; TENSION; 1972. End: Let the film / find the form.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2027-01-03_064-frei-otto-soap-film/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2027-01-03_064-frei-otto-soap-film/cover.png",
@@ -381,7 +383,7 @@
    "title": "Vitruvius: useful, sturdy, beautiful",
    "text": "A 2,000-year-old design brief.\n\nVitruvius wrote De architectura, in ten books, probably between 30 and 20 BC. Its often-cited triad is utilitas, firmitas and venustas: utility, strength and beauty. In plain words, a building should be useful, sturdy and beautiful. The same test works for a chair or a kettle.\n\nWhich of the three gets forgotten most?\n\nSources: Wikipedia, “De architectura”; World History Encyclopedia, “Vitruvius”.\n\n#vitruvius #architecture #designhistory #designthinking",
    "shotlist": "Single 1080x1350 render: three ORIGINAL objects on cream stone: a solid stone block (strength), a brushed-aluminium tool handle (utility), a polished copper curved form (beauty); soft studio light, shallow depth of field. No text in the image.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "images": [
     {
@@ -403,7 +405,7 @@
    "title": "Rule of thirds",
    "text": "Move the object off centre.\n\nThe rule of thirds divides an image into nine equal parts with two horizontal and two vertical lines, and places key elements on those lines or where they cross. The expression was first written down by John Thomas Smith in 1797, in Remarks on Rural Scenery. His rule was about proportions of light, dark and landscape, not today's grid.\n\nCentred or on a third?\n\nSources: Wikipedia, “Rule of thirds”.\n\n#composition #productrendering #photography #blender3d",
    "shotlist": "Original copper-capped aluminium bottle on cream stone. Shots: stop-motion camera pan centred > left third > intersection; thin copper 3x3 grid overlay in the edit; macro on a third; hero. Labels: FIG. 01 · NINE PARTS; ON THE LINE; INTERSECTION; 1797. End: Off centre, / on purpose.",
-   "status": "pending_approval",
+   "status": "approved",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2027-01-03_066-rule-of-thirds/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2027-01-03_066-rule-of-thirds/cover.png",
