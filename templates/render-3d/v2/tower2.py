@@ -46,7 +46,7 @@ ZA = 1.3+NT*TH
 a = Boxes(); a.add(-X-.05, X+.05, -Y-.05, Y+.05, 0, .10, 0); a.add(-X-.03, X+.03, -Y-.03, Y+.03, .10, .20, 3); a.add(-X+.06, X-.06, -Y+.06, Y-.06, .2, .8, 1); ring(a, .2, .74, .24, .05, 0, NX, NY, 1.2); a.add(-X-.05, X+.05, -Y-.05, Y+.05, .70, .84, 0)
 a.add(-X-.30, X+.30, -Y-.30, Y+.30, .84, .94, 0); a.add(-X-.36, X+.36, -Y-.36, Y+.36, .94, 1.03, 3); a.add(-X-.1, X+.1, -Y-.1, Y+.1, 1.03, 1.1, 0)
 parts.append((a.make("attic", mats, .012), ZA))
-sweep(stone(scale=1., bump=.003), 14, 9, 90, -40); world(power=.3); C = (0, 0, 3.2)
+sweep(stone(scale=1., bump=.003), 14, 9, 220, -40); world(power=.3); C = (0, 0, 3.2)
 softbox("back", (-6, 17, 12), C, 16, 14, 3.2, falloff=.9); key = softbox("key", (-13, -7, 11), C, 5.5, 5.5, 30, (1, .92, .83), .5); key.visible_shadow = False
 softbox("rim", (13, 6, 6), C, 2, 14, 10, (1, .9, .8), .4); wash((2, 2, 26), (0, 8, 0), 18, 6500)
 def land(k): return 4 if k == 0 else (12+k*5 if k <= NT else 12+NT*5+12)
