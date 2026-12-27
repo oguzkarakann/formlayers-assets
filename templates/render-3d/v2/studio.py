@@ -54,11 +54,11 @@ def brushed(name, col, rough=(.24, .38), along='x', depth=.0006):
     streak = s.noise(1., 5., st); smudge = s.noise(1.1, 3.)
     r = s.math('ADD', s.remap(streak, rough[0], rough[1]), s.remap(smudge, -.03, .05))
     return s.rough(r).bump(streak, depth).m
-def satin(name, col, rough=(.2, .3), metal=1., **kw):
+def satin(name, col, rough=(.2, .3), metal=1., grain=.0004, **kw):
     """Plated or polymer surface with uneven gloss."""
     s = Mat(name, col, metal, **kw)
     r = s.math('ADD', s.remap(s.noise(2.3, 5.), rough[0], rough[1]), s.remap(s.noise(38, 2.), -.02, .03))
-    return s.rough(r).bump(s.noise(70, 2.), .0004).m
+    return s.rough(r).bump(s.noise(70, 2.), grain).m
 def stone(name="stone", c0="#F3EBDF", c1="#E4D8C7", scale=1., bump=.005):
     s = Mat(name, c0, 0., .7); a = s.noise(.9*scale, 6.); g = s.noise(22*scale, 6.)
     s.tint(s.math('ADD', s.math('MULTIPLY', a, .35), s.math('MULTIPLY', g, .65)), c0, c1, .3, .75)

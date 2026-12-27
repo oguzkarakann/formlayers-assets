@@ -90,15 +90,16 @@ def main():
             im = src[i]; k = i-a
             blur = 26*(1-k/TR)**2 if si and k < TR and not sh.get("hard") else (26*(1-(b-1-i)/TR)**2 if b-1-i < TR and not (si+1 < N and C["SHOTS"][si+1].get("hard")) else 0)
             if blur > .4: im = im.filter(ImageFilter.GaussianBlur(blur))
-            L = Layer(); header(L, f"{C['LAYER']} · {si+1}/{N}"); draw(L, sh, i, b, tr)
+            L = Layer(); sh.get('head', True) and header(L, f"{C['LAYER']} · {si+1}/{N}"); draw(L, sh, i, b, tr)
             if sh.get("title"):
                 w1, w2, y = sh["title"][:3]; hold = sh["title"][3] if len(sh["title"]) > 3 else 1.7
                 title(L, w1, w2, y, 1-ease((k/FPS-hold)/.35), light=sh.get("light"))      # visible from the very first frame
             put(L.over(im))
         if not any(s["src"] == sh["src"] for s in C["SHOTS"][si+1:]) and C.get("COVER", (None,))[0] != si: cache.pop(sh["src"], None)
     e = C["END"]
-    for i in range(int(2.4*FPS)):
-        t = i/FPS; im = Image.new("RGB", (W, H), KREM); L = Layer(); header(L, f"{C['LAYER']} · {N}/{N}")
+    ed = C.get("ENDSEC", 1.6); sp = 2.4/ed
+    for i in range(int(ed*FPS)):
+        t = i/FPS*min(sp, 1.6); im = Image.new("RGB", (W, H), KREM); L = Layer(); header(L, f"{C['LAYER']} · {N}/{N}")
         q = ease(t/.5); title(L, e[0], e[1], 690, q, 124, 26*(1-q)); L.line((70, 1010), (70+760*ease((t-.2)/.6), 1010), COP, 1, 2.5)
         q = ease((t-.4)/.5)
         for j, s in enumerate(e[2:4]): L.text((70, 1050+j*52+14*(1-q)), s, inter(36), ESP, q)
