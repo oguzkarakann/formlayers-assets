@@ -37,6 +37,9 @@ if SHOT == "rise":
             o.location = l; o.keyframe_insert("location", frame=fr_); o.hide_render = h; o.keyframe_insert("hide_render", frame=fr_)
 lathe("drum", [(0, -.55), (6.0, -.55), (6.05, -.5), (6.05, -.06), (6.0, -.01), (4.4, -.01), (4.35, -.06), (4.35, -.5), (0, -.5)], stone("drum", scale=1., bump=.004), 144)
 sw = sweep(stone(scale=.5, bump=.004), 26, 14, 160, -70); sw.location.z = -.55; world(power=.3); C = (0, 0, 2.5)
+if SHOT == "under":                                 # bright sky behind the oculus, seen by the camera only
+    m = bpy.data.materials.new("sky"); m.use_nodes = True; p = m.node_tree.nodes["Principled BSDF"]; p.inputs["Base Color"].default_value = (0, 0, 0, 1); p.inputs["Emission Color"].default_value = hexc("#F3E9DC"); p.inputs["Emission Strength"].default_value = 1.6
+    sky = obj("sky", [(-90, -90, 45), (90, -90, 45), (90, 90, 45), (-90, 90, 45)], [(3, 2, 1, 0)], m); sky.visible_diffuse = sky.visible_glossy = sky.visible_shadow = False
 if SHOT == "rise":
     softbox("back", (-8, 26, 18), C, 24, 18, 2.6, falloff=.9); k = softbox("key", (-20, -9, 15), C, 6, 6, 62, (1, .92, .83), .5); k.visible_shadow = False
     softbox("rim", (20, 8, 8), C, 3, 18, 12, (1, .9, .8), .4); wash((0, 4, 34), (0, 8, 0), 24, 12000)
