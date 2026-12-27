@@ -52,7 +52,7 @@ if SHOT == "wide":
 def state(i):
     t = i/(F0-1); e = .5*t+.5*ss(t); z = size(i); l.size = z; l.keyframe_insert("size", frame=i)
     for o in lamp: o.scale = (z, z, 1); o.keyframe_insert("scale", frame=i)
-    if SHOT == "grow": camera(lerp((1.5, -7.6, 5.6), (.5, -7.9, 5.2), e), (.42, .22, .42), 72, 9, (0, -.1, .4))
+    if SHOT == "grow": camera(lerp((1.5, -7.6, 5.6), (.5, -7.9, 5.2), e), (.27, .22, .42), 70, 9, (0, -.1, .4))
     elif SHOT == "wide": camera(lerp((5.9, 7.6, 2.9), (6.9, 6.7, 2.7), e), (-.75, -.35, 1.42), 47, 11, (0, 0, .5))
     elif SHOT == "edge": camera(lerp((1.1, -3.2, 2.3), (1.7, -3.0, 2.2), e), lerp((.62, .02, .06), (.85, .12, .04), e), 78, 9, (.75, .05, 0))
     else: camera(lerp((2.6, -4.9, 1.35), (.9, -5.6, 1.2), e), (.02, .1, .84), lerp(62., 66., e), 5.6, (.02, -.62, .3))
