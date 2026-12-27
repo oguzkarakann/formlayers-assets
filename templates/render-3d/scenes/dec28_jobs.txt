@@ -1,0 +1,19 @@
+a/hero.png csk.py hero H 1 0
+b/hero.png ls.py hero H 1.0
+a/S0.png csk.py seq L 0 0
+a/S1.png csk.py seq L .25 0
+a/S2.png csk.py seq L .5 0
+a/S3.png csk.py seq L .75 0
+a/S4.png csk.py seq L 1 0
+b/L1.png ls.py seq L 0.05
+b/L2.png ls.py seq L 0.2
+b/L3.png ls.py seq L 0.5
+b/L4.png ls.py seq L 1
+b/L5.png ls.py seq L 2
+b/L6.png ls.py seq L 4
+a/mcsk.png csk.py mcsk H 1 0
+a/mcb.png csk.py mcb H 1 0
+a/sec.png csk.py sec H 1 1
+b/penh.png ls.py pen H 0.05
+b/pens.png ls.py pen H 3
+b/low.png ls.py low H 1.5

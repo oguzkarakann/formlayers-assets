@@ -1,0 +1,11 @@
+LAYER=MAKING
+SH=1.8
+T1=Bigger light,
+T2=softer shadow.
+L1=Same power. Only the light's size changes.
+L2=Small source: hard edges. Large source: soft edges.
+SRC=SOURCE: WIKIPEDIA · HARD AND SOFT LIGHT
+/tmp/fl/b/hero.png|1.0,1.07,0.5,0.55|[("tag",0.15,(70,330),"FIG. 01 · ONE AREA LIGHT"),("br",0.4,(330,1050,980,1400)),("tag",0.7,(330,1430),"SIZE 1 · SAME POWER")]
+FLEX|/tmp/fl/b/L1.png,/tmp/fl/b/L2.png,/tmp/fl/b/L3.png,/tmp/fl/b/L4.png,/tmp/fl/b/L5.png,/tmp/fl/b/L6.png|10|[("tag",0.1,(70,330),"FIG. 02 · LIGHT SIZE")]|SIZE 0.05;SIZE 0.2;SIZE 0.5;SIZE 1;SIZE 2;SIZE 4|0
+FLEX|/tmp/fl/b/penh.png,/tmp/fl/b/pens.png|24|[("tag",0.1,(70,330),"FIG. 03 · SHADOW EDGE")]|SIZE 0.05 · HARD EDGE;SIZE 3 · SOFT EDGE|0
+/tmp/fl/b/low.png|1.0,1.07,0.5,0.5|[("tag",0.15,(70,330),"FIG. 04 · WRAP"),("tag",0.6,(70,1440),"LARGE SOURCE · SOFT LIGHT")]

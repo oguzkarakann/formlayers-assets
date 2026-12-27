@@ -1,0 +1,12 @@
+LAYER=FORM
+SH=1.8
+T1=Cone
+T2=or step?
+L1=Countersink: a cone, so the screw head sits flush.
+L2=Counterbore: a flat-bottomed step for cap screws.
+SRC=SOURCE: XOMETRY
+/tmp/fl/a/hero.png|1.0,1.07,0.5,0.5|[("tag",0.15,(70,330),"FIG. 01 · TWO HOLES, TWO HEADS"),("br",0.35,(110,790,390,950)),("tag",0.55,(110,690),"COUNTERSINK"),("br",0.75,(670,925,930,1095)),("tag",0.95,(640,1125),"COUNTERBORE")]
+FLEX|/tmp/fl/a/S0.png,/tmp/fl/a/S1.png,/tmp/fl/a/S2.png,/tmp/fl/a/S3.png,/tmp/fl/a/S4.png|12|[("tag",0.1,(70,330),"FIG. 02 · SEATING")]|CLEARANCE HOLES;LOWERING;LOWERING;ALMOST;BOTH FLUSH|0
+/tmp/fl/a/mcsk.png|1.0,1.08,0.5,0.5|[("tag",0.15,(70,330),"FIG. 03 · COUNTERSINK"),("br",0.4,(330,760,750,1160)),("tag",0.7,(330,1190),"CONE · 82° / 90°")]
+/tmp/fl/a/mcb.png|1.0,1.08,0.5,0.5|[("tag",0.15,(70,330),"FIG. 04 · COUNTERBORE"),("br",0.4,(330,760,750,1160)),("tag",0.7,(330,1190),"FLAT-BOTTOMED STEP")]
+/tmp/fl/a/sec.png|1.0,1.05,0.5,0.5|[("tag",0.15,(70,330),"FIG. 05 · SECTION"),("br",0.4,(130,740,370,920)),("tag",0.6,(130,640),"CONE"),("br",0.8,(710,740,950,920)),("tag",1.0,(690,950),"STEP")]
