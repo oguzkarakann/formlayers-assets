@@ -43,7 +43,7 @@ for x, y, z in cor:
     c = lathe("collar", [(.09, 0), (.26, 0), (.28, .02), (.28, .10), (.25, .13), (.09, .13)], dk, 96); c.location = (x, y, 0)
 lathe("disc", [(0, -.6), (4.4, -.6), (4.5, -.5), (4.5, -.08), (4.42, 0), (0, 0)], stone("pl", "#4B392D", "#38291F", .9, .004), 256)
 sweep(satin("set", "#3A2A20", (.56, .62), 0., grain=.0003), 14, 9, 160, -40).location.z = -.6; world("#C9A882", .06); C = (0, 0, 2)
-softbox("back", (0, 13, 9), C, 18, 10, 5, falloff=.8); softbox("left", (-11, -2, 6), C, 6, 12, 5, (1, .97, .93), .6); softbox("right", (12, 0, 5), C, 5, 12, 5, (1, .95, .9), .6); softbox("tent", (0, -3, 15), C, 30, 30, 2.4, falloff=.95); softbox("front", (-6, -17, 5), C, 14, 10, 1.6, falloff=.95); wash((-3, -2, 16), (0, 0, 0), 5, 2600)
+softbox("back", (0, 13, 9), C, 18, 10, 5, falloff=.8); softbox("low", (-9, 11, 3.2), C, 24, 9, 3.2, (1, .95, .9), .9).visible_diffuse = False; softbox("left", (-11, -2, 6), C, 6, 12, 5, (1, .97, .93), .6); softbox("right", (12, 0, 5), C, 5, 12, 5, (1, .95, .9), .6); softbox("tent", (0, -3, 15), C, 30, 30, 2.4, falloff=.95); softbox("front", (-6, -17, 5), C, 14, 10, 1.6, falloff=.95); wash((-3, -2, 16), (0, 0, 0), 5, 2600)
 def state(i):
     t = i/(F0-1); e = .4*t+.6*ss(t); q = smoother((i-8)/70)+(.035*math.exp(-(i-70)/16)*math.sin((i-70)*.42) if i > 70 else 0) if SHOT == "rise" else 1.
     for k in keys: k.value = min(1.2, q); k.slider_max = 1.3; k.keyframe_insert("value", frame=i)

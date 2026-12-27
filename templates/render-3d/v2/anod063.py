@@ -33,7 +33,7 @@ if SHOT == "layer":
         g_ = .06+.94*smoother((i-4)/40); return {"alu": (1.7, -BY/2, .8), "ox": (BX/2-.12, -BY/2, HA+.5*HO*g_), "pore": (cen[1][0], -BY/2, HA+1.2), "seal": (1.6, -BY/2, HA+HO+.06)}
 else:
     def knurl(t, r, z): return r-.028*(abs(math.sin(t*36))**.7)*max(0, min(1, (z-.32)/.05, (1.42-z)/.05)) if r > 1.4 else r
-    prof = [(0, .0), (1.44, .0), (1.5, .06), (1.5, .3)]+[(1.5, .3+1.14*k/40) for k in range(1, 41)]+[(1.5, 1.68), (1.42, 1.76), (1.12, 1.76), (1.08, 1.72), (1.05, 1.62), (0, 1.62)]
+    prof = [(0, .0), (1.44, .0), (1.5, .06), (1.5, .3)]+[(1.5, .3+1.14*k/160) for k in range(1, 161)]+[(1.5, 1.68), (1.42, 1.76), (1.12, 1.76), (1.08, 1.72), (1.05, 1.62), (0, 1.62)]
     s = Mat("ano", "#CFCBC5", 1.); r_ = s.node("SeparateXYZ", {0: s.co}); g = s.noise(75, 3.); s.rough(s.remap(g, .19, .28)).bump(g, .0006)
     front = s.node("Value"); f = s.node("MapRange", {"Value": s.math('ADD', r_.outputs[2], s.math('MULTIPLY', s.noise(3, 3.), .12)), "From Max": .0, "From Min": .1}); 
     s.nt.links.new(front.outputs[0], f.inputs["From Min"]); s.nt.links.new(s.math('ADD', front.outputs[0], .10), f.inputs["From Max"])

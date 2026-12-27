@@ -9,7 +9,7 @@ lathe("body", [(0, .0), (.9, 0)]+arc(.92, .10, .10, -90, 0, 10)+[(1.02, z/10) fo
 lathe("gasket", [(.3, 4.46), (.55, 4.46), (.56, 4.48), (.56, 4.54), (.55, 4.56), (.3, 4.56)], dk)
 CZ = 4.57
 def knurl(t, r, z): return r-.018*(abs(math.sin(t*30))**.7)*max(0, min(1, (z-CZ-.16)/.04, (CZ+.72-z)/.04)) if r > .6 else r
-lathe("cap", [(0, CZ), (.62, CZ)]+arc(.62, CZ+.04, .04, -90, 0, 6)+[(.66, CZ+.06+.8*k/40) for k in range(41)]+arc(.60, CZ+.88, .06, 0, 90, 10)+[(.36, CZ+.94), (.33, CZ+.90), (0, CZ+.90)], cu, 1080, knurl, 40)
+lathe("cap", [(0, CZ), (.62, CZ)]+arc(.62, CZ+.04, .04, -90, 0, 6)+[(.66, CZ+.06+.8*k/160) for k in range(161)]+arc(.60, CZ+.88, .06, 0, 90, 10)+[(.36, CZ+.94), (.33, CZ+.90), (0, CZ+.90)], cu, 1080, knurl, 40)
 A = Vector((0, 0, CZ+.5)); sweep(stone(scale=.8, bump=.004), 16, 9, 160, -40); world(power=.3); C = (0, 0, 2.5)
 softbox("back", (-3, 17, 13), C, 22, 12, 4.4, falloff=.95); softbox("key", (-11, -6, 11), C, 6, 8, 14, (1, .94, .86), .6); softbox("rim", (12, 3, 6), C, 2.4, 12, 13, (1, .9, .8), .5); wash((-2, 2, 22), (0, 8, 0), 16, 5200); flag((4, -14, 6), C, 11, 8)
 def put(p, x, y):                                    # shift the lens until point p lands on screen position x, y (0..1, from top left)
