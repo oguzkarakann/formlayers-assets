@@ -59,10 +59,10 @@ def satin(name, col, rough=(.2, .3), metal=1., **kw):
     s = Mat(name, col, metal, **kw)
     r = s.math('ADD', s.remap(s.noise(2.3, 5.), rough[0], rough[1]), s.remap(s.noise(38, 2.), -.02, .03))
     return s.rough(r).bump(s.noise(70, 2.), .0004).m
-def stone(name="stone", c0="#F3EBDF", c1="#E4D8C7"):
-    s = Mat(name, c0, 0., .7); a = s.noise(.9, 6.); g = s.noise(22, 6.)
+def stone(name="stone", c0="#F3EBDF", c1="#E4D8C7", scale=1., bump=.005):
+    s = Mat(name, c0, 0., .7); a = s.noise(.9*scale, 6.); g = s.noise(22*scale, 6.)
     s.tint(s.math('ADD', s.math('MULTIPLY', a, .35), s.math('MULTIPLY', g, .65)), c0, c1, .3, .75)
-    return s.rough(s.remap(g, .5, .75)).bump(g, .005).m
+    return s.rough(s.remap(g, .5, .75)).bump(g, bump).m
 
 # ---------- meshes ----------
 def obj(name, V, F, m, ang=30, weld=1e-5):
