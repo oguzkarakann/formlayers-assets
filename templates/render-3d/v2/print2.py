@@ -54,7 +54,7 @@ def state(i):
     for k, o in ST: o.hide_render = k+1 >= int(n); o.keyframe_insert("hide_render", frame=i)
     k = min(N-1, int(n)); x0, x1 = ext(k); ph = i*.30; z = min(n, N)*LH+.012
     up = ss((i-96)/16)*3.2 if SHOT == "print" else 20
-    p = (lerp(x0+.1, x1-.1, .5+.5*math.sin(ph)), (.55*math.sin(ph*.37)), z+up)
+    px = lerp(x0+.1, x1-.1, .5+.5*math.sin(ph)); p = (px, (.55*math.sin(ph*.37)), z-droop(px, max(0, k-1))+up)      # follow the sagging layer
     for o in noz: o.location = p
     if SHOT == "print": camera(lerp((-2.6, -10.8, 3.3), (1.6, -11.2, 2.5), e), lerp((.3, 0, 1.3), (.78, 0, 1.3), e), 47, 11, (.4, -.7, lerp(.6, 1.8, e)))
     else: camera(lerp((-2.3, -5.6, .75), (3.6, -5.3, .7), smoother(t)), lerp((-.95, 0, 1.55), (1.55, 0, 1.45), smoother(t)), 72, 9, lerp((-1.0, -.72, 1.6), (2.0, -.72, 1.6), smoother(t)))

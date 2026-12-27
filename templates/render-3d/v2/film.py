@@ -37,7 +37,8 @@ class Layer:
         return w
     def over(s, base):
         o = s.im.resize((W, H), Image.BOX); base.paste(o, (0, 0), o); return base
-def header(L, right): L.text((70, 240), "FORM LAYERS", mono(25), ESP); L.text((W-70, 240), right, mono(25), ESP, 1., "ra")
+def header(L, right, light=False):
+    c = KREM if light else ESP; L.text((70, 240), "FORM LAYERS", mono(25), c); L.text((W-70, 240), right, mono(25), c, 1., "ra")
 def title(L, w1, w2, y, a, size=112, dy=0, light=False):
     L.text((68, y+dy), w1, fr(size), KREM if light else ESP, a); L.text((68, y+dy+size*1.08), w2, fr(size, True), KREM if light else MOCHA, a)
 class Src:
@@ -88,9 +89,11 @@ def main():
         tr = json.load(open(sh["track"])) if sh.get("track") else None
         for i in range(a, b):
             im = src[i]; k = i-a
+            if sh.get("src2"):                       # wipe: src on the left, src2 on the right
+                x = round(W*max(0., min(1., sh["wipe"](i)))); two = get(sh["src2"])[i]; im = im.copy(); im.paste(two.crop((x, 0, W, H)), (x, 0)); ImageDraw.Draw(im).line([(x, 0), (x, H)], fill=KREM, width=3)
             blur = 26*(1-k/TR)**2 if si and k < TR and not sh.get("hard") else (26*(1-(b-1-i)/TR)**2 if b-1-i < TR and not (si+1 < N and C["SHOTS"][si+1].get("hard")) else 0)
             if blur > .4: im = im.filter(ImageFilter.GaussianBlur(blur))
-            L = Layer(); sh.get('head', True) and header(L, f"{C['LAYER']} · {si+1}/{N}"); draw(L, sh, i, b, tr)
+            L = Layer(); sh.get('head', True) and header(L, f"{C['LAYER']} · {si+1}/{N}", sh.get('light')); draw(L, sh, i, b, tr)
             if sh.get("title"):
                 w1, w2, y = sh["title"][:3]; hold = sh["title"][3] if len(sh["title"]) > 3 else 1.7
                 title(L, w1, w2, y, 1-ease((k/FPS-hold)/.35), light=sh.get("light"))      # visible from the very first frame
@@ -107,5 +110,5 @@ def main():
         put(L.over(im))
     ff.stdin.close(); assert ff.wait() == 0; print("frames", n, round(n/FPS, 2), "s")
     if len(sys.argv) > 3:
-        s, i, w1, w2, y = C["COVER"][:5]; im = get(C["SHOTS"][s]["src"])[i]; L = Layer(); header(L, C["LAYER"]); L.line((70, y-26), (420, y-26), COP, 1, 2.5); title(L, w1, w2, y, 1., light=C["SHOTS"][s].get("light")); L.over(im).save(sys.argv[3])
+        s, i, w1, w2, y = C["COVER"][:5]; im = get(C["SHOTS"][s].get("cover_src", C["SHOTS"][s]["src"]))[i]; L = Layer(); header(L, C["LAYER"], C["SHOTS"][s].get("light")); L.line((70, y-26), (420, y-26), COP, 1, 2.5); title(L, w1, w2, y, 1., light=C["SHOTS"][s].get("light")); L.over(im).save(sys.argv[3])
 if __name__ == "__main__": main()

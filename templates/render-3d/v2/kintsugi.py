@@ -49,6 +49,6 @@ sweep(stone(scale=.6, bump=.004), 34, 16, 160, -60); world(power=.3)
 C = (0, 0, 4)
 softbox("back", (-14, 26, 24), C, 26, 18, 5, falloff=.9); softbox("key", (-26, -8, 20), C, 14, 14, 13, (1, .93, .85), .6); softbox("rim", (24, 10, 9), C, 4, 22, 9, (1, .9, .8), .4)
 flag((20, -16, 10), C, 14, 22); wash((-6, 6, 44), (0, 14, 0), 30, 22000)
-camera((2.5, -23.5, 11.2), (.7, 0, 3.9), 80, 3.6, (.6, -5.6, 4.6))
+camera((2.5, -23.5, 11.2), (.5, 0, 3.8), 71, 3.6, (.6, -5.6, 4.6))
 render_setup(W, H, int(SPP), 0, float(os.environ.get("EXPO", "0"))); sc.cycles.adaptive_threshold = .01
 sc.render.filepath = OUT; bpy.ops.render.render(write_still=True)
