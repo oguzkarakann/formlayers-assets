@@ -20,8 +20,8 @@ lathe("lid", [(0, 4.14), (.95, 4.14), (.98, 4.17), (.98, 4.28), (.95, 4.31), (0,
 # neighbours that catch the light
 bpy.ops.mesh.primitive_uv_sphere_add(segments=128, ring_count=64, radius=.62, location=(1.75, -1.0, .62)); o = bpy.context.object; o.data.materials.append(cream); bpy.ops.object.shade_smooth()
 slab("block", 1.5, 1.5, 0, 2.5, .12, cream, .04).location = (-2.1, .7, 0)
-sweep(stone(c0="#CDBBA5", c1="#B9A58D", scale=1., bump=.003), 9, 7, 60, -30); world("#C9A882", .10); C = (0, 0, 2)
-softbox("back", (-6, 12, 9), C, 9, 9, .5, falloff=.9); softbox("rim", (9, 4, 6), C, 1.6, 9, 2., (1, .93, .85), .4); wash((-4, -4, 13), C, 7, 220)
+sweep(stone(c0="#CDBBA5", c1="#B9A58D", scale=1., bump=.003), 14, 7, 160, -30); world("#C9A882", .10); C = (0, 0, 2)
+softbox("back", (-6, 12, 9), C, 9, 9, .5, falloff=.9).visible_diffuse = False; softbox("rim", (9, 4, 6), C, 1.6, 9, 2., (1, .93, .85), .4); wash((-4, -4, 13), C, 7, 220)
 def state(i):
     t = i/(F0-1); en = .5*t+.5*ss(t); glow.default_value = .55*2**ev(i); glow.keyframe_insert("default_value", frame=i)
     if SHOT == "ramp": camera(lerp((-1.6, -14.5, 3.4), (1.2, -13.4, 3.0), en), (0, 0, 2.05), 62, 7, (0, -.9, 2.2))
