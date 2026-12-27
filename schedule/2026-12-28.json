@@ -154,14 +154,15 @@
    "title": "AgX: bright colours go to white",
    "text": "Why bright colours turn white in your render.\n\nBlender 4.0 replaced Filmic with AgX as the default view transform in new files. AgX handles over-exposed areas better than Filmic. Very bright colours go towards white, similar to real cameras. Here one copper light is pushed brighter, step by step.\n\nStandard, Filmic or AgX: which do you render with?\n\nSources: Blender 4.0 Release Notes, “Color Management”.\n\n#blender3d #agx #colormanagement #3drender #productrendering",
    "shotlist": "Original frosted-glass cylinder lamp with a glowing copper-tinted core on cream stone. Shots: stop-motion exposure ramp +0 > +2 > +4 > +6, split frame Standard vs AgX; macro of the highlight (Standard: flat saturated orange, AgX: rolls to white); hero. Labels: FIG. 01 · SAME SCENE; STANDARD; AGX; +4 EV. End: Bright goes / to white.",
-   "status": "approved",
+   "status": "stopped",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-30_054-agx-highlights/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-30_054-agx-highlights/cover.png",
    "instagram": {
     "type": "reel",
     "shouldShareToFeed": true
-   }
+   },
+   "stoppedNote": "2026-12-27: Oğuz asked for only the hardest Reels this week. Do not render or schedule; scene kept in templates/render-3d/v2/."
   },
   {
    "dueAt": "2026-12-30T18:00:00+03:00",
@@ -230,14 +231,15 @@
    "title": "Thin film interference",
    "text": "One thin layer, a whole spectrum.\n\nBlender 4.2 added physically accurate thin film interference to the Principled BSDF, for specular reflection and transmission. In 4.2 it applied only to dielectric materials and was not yet supported in EEVEE. Here only the film thickness changes.\n\nGlass, coatings or bubbles: where would you use it?\n\nSources: Blender 4.2 LTS Release Notes, “Cycles”.\n\n#blender3d #cycles #3drender #shading",
    "shotlist": "Original clear glass sphere and a glass dish on cream stone, copper base ring. Shots: stop-motion film thickness 0 > 200 > 400 > 600 > 800 nm; macro of the colour bands; hero. Labels: FIG. 01 · PRINCIPLED BSDF; THIN FILM THICKNESS; DIELECTRIC ONLY; CYCLES. End: One thin / layer.",
-   "status": "approved",
+   "status": "stopped",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-31_058-thin-film/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2026-12-31_058-thin-film/cover.png",
    "instagram": {
     "type": "reel",
     "shouldShareToFeed": true
-   }
+   },
+   "stoppedNote": "2026-12-27: Oğuz asked for only the hardest Reels this week. Do not render or schedule; scene kept in templates/render-3d/v2/."
   },
   {
    "dueAt": "2027-01-01T18:00:00+03:00",
@@ -289,14 +291,15 @@
    "title": "Light linking",
    "text": "One light, one object. The rest ignores it.\n\nBlender 4.0 added light linking to Cycles: lights can be set to affect only specific objects in the scene. Shadow linking also controls which objects block a light. It lets you add a highlight to one part without touching the rest of the set.\n\nRim light or highlight: where would you use it?\n\nSources: Blender 4.0 Release Notes, “Cycles”.\n\n#blender3d #cycles #lighting #productrendering",
    "shotlist": "Original set: aluminium cylinder, cream block, copper ring. Shots: stop-motion one strip light linked off > linked to the ring only > linked to all; macro of the ring highlight while the block stays unchanged; hero. Labels: FIG. 01 · ONE STRIP LIGHT; LINKED: RING ONLY; SHADOW LINKING; CYCLES 4.0. End: Light only / what matters.",
-   "status": "approved",
+   "status": "stopped",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2027-01-01_060-light-linking/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2027-01-01_060-light-linking/cover.png",
    "instagram": {
     "type": "reel",
     "shouldShareToFeed": true
-   }
+   },
+   "stoppedNote": "2026-12-27: Oğuz asked for only the hardest Reels this week. Do not render or schedule; scene kept in templates/render-3d/v2/."
   },
   {
    "dueAt": "2027-01-02T20:00:00+03:00",
@@ -405,14 +408,15 @@
    "title": "Rule of thirds",
    "text": "Move the object off centre.\n\nThe rule of thirds divides an image into nine equal parts with two horizontal and two vertical lines, and places key elements on those lines or where they cross. The expression was first written down by John Thomas Smith in 1797, in Remarks on Rural Scenery. His rule was about proportions of light, dark and landscape, not today's grid.\n\nCentred or on a third?\n\nSources: Wikipedia, “Rule of thirds”.\n\n#composition #productrendering #photography #blender3d",
    "shotlist": "Original copper-capped aluminium bottle on cream stone. Shots: stop-motion camera pan centred > left third > intersection; thin copper 3x3 grid overlay in the edit; macro on a third; hero. Labels: FIG. 01 · NINE PARTS; ON THE LINE; INTERSECTION; 1797. End: Off centre, / on purpose.",
-   "status": "approved",
+   "status": "stopped",
    "added": "2026-12-27 Sunday plan, awaiting Oğuz's approval",
    "video": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2027-01-03_066-rule-of-thirds/reel.mp4",
    "cover": "https://raw.githubusercontent.com/oguzkarakann/formlayers-assets/main/posts/2027-01-03_066-rule-of-thirds/cover.png",
    "instagram": {
     "type": "reel",
     "shouldShareToFeed": true
-   }
+   },
+   "stoppedNote": "2026-12-27: Oğuz asked for only the hardest Reels this week. Do not render or schedule; scene kept in templates/render-3d/v2/."
   }
  ]
 }
